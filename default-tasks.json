@@ -1,11 +1,11 @@
 {
- "version": "2027-2028.3",
+ "version": "2027-2028.4",
  "months": [
   {
    "year": 2027,
    "month": 1,
    "workDays": 20,
-   "notice": "□ 소방종합정밀점검(건축물 사용승인일이 속하는 달) / □ 작동기능점검(종합정밀점검 받은 달부터 6개월이 되는 달)"
+   "notice": "• 소방종합점검(건축물 사용승인일이 속하는 달) / • 작동점검(종합점검 받은 달부터 6개월이 되는 달)"
   },
   {
    "year": 2027,
@@ -17,7 +17,7 @@
    "year": 2027,
    "month": 3,
    "workDays": 22,
-   "notice": "*학교운영위원회 구성 절차 학교 사정에 맞게 세부절차 제정(학부모 총회 일정 확인)"
+   "notice": "• 학교운영위원회 구성 절차 학교 사정에 맞게 세부절차 제정(학부모 총회 일정 확인)"
   },
   {
    "year": 2027,
@@ -89,7 +89,7 @@
  "holidays": [
   {
    "date": "2027-01-01",
-   "name": "새해 첫날"
+   "name": "신정"
   },
   {
    "date": "2027-02-06",
@@ -125,7 +125,7 @@
   },
   {
    "date": "2027-05-13",
-   "name": "석가탄신일"
+   "name": "부처님 오신 날"
   },
   {
    "date": "2027-06-06",
@@ -149,7 +149,7 @@
   },
   {
    "date": "2027-09-14",
-   "name": "추석연휴"
+   "name": "추석 연휴"
   },
   {
    "date": "2027-09-15",
@@ -157,7 +157,7 @@
   },
   {
    "date": "2027-09-16",
-   "name": "추석연휴"
+   "name": "추석 연휴"
   },
   {
    "date": "2027-10-03",
@@ -185,7 +185,7 @@
   },
   {
    "date": "2028-01-01",
-   "name": "새해 첫날"
+   "name": "신정"
   },
   {
    "date": "2028-01-26",
@@ -193,7 +193,7 @@
   },
   {
    "date": "2028-01-27",
-   "name": "설날(음 1.1.)"
+   "name": "설날"
   },
   {
    "date": "2028-01-28",
@@ -202,43 +202,43 @@
  ],
  "tasks": [
   {
-   "id": "d-2027-01-04-01",
-   "date": "2027-01-04",
-   "weekly": false,
-   "title": "인계인수서 작성(실장)",
+   "id": "w-2027-01-03-01",
+   "date": "2027-01-03",
+   "weekly": true,
+   "title": "관리자 선임신고 및 담당자 교육 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-01-04-r2-001",
-   "date": "2027-01-04",
-   "weekly": false,
-   "title": "출납원 인감변경 신고",
+   "id": "w-2027-01-03-02",
+   "date": "2027-01-03",
+   "weekly": true,
+   "title": "교육시설통합정보망, 시설물 통합 정보관리시스템 담당자 변경",
    "detail": "",
-   "category": "세입",
+   "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-01-04-02",
-   "date": "2027-01-04",
-   "weekly": false,
-   "title": "행정실 업무분장 결재",
+   "id": "d-2027-01-04-06",
+   "date": "2027-01-03",
+   "weekly": true,
+   "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-01-04-03",
-   "date": "2027-01-04",
-   "weekly": false,
-   "title": "직책급업무수행경비 지급",
+   "id": "d-2027-01-06-04",
+   "date": "2027-01-03",
+   "weekly": true,
+   "title": "2026년 상시근로자 장애인고용현황 보고자료(공문 시행 시)",
    "detail": "",
-   "category": "지출",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-01-04-04",
+   "id": "d-2027-01-04-05",
    "date": "2027-01-04",
    "weekly": false,
    "title": "안전점검의 날",
@@ -247,46 +247,55 @@
    "source": "default"
   },
   {
-   "id": "d-2027-01-04-r2-002",
+   "id": "d-2027-01-04-04",
    "date": "2027-01-04",
    "weekly": false,
-   "title": "공무직 현원 변동 보고",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "급여",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-01-04-r2-003",
+   "id": "d-2027-01-04-03",
    "date": "2027-01-04",
    "weekly": false,
-   "title": "관리자 선임신고 및 담당자 교육 확인(소방,가스,석면,승강기,놀이시설,기계설비)",
+   "title": "행정실 업무분장 점검(변경시)",
    "detail": "",
-   "category": "시설",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-01-04-r2-004",
+   "id": "d-2027-01-06-03",
    "date": "2027-01-04",
    "weekly": false,
-   "title": "교육시설통합시스템,시설물통합정보관리시스템 담당자 변경(인사이동 시)",
+   "title": "여비 지급 확인",
    "detail": "",
-   "category": "시설",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-01-04-r2-005",
+   "id": "d-2027-01-04-01",
    "date": "2027-01-04",
    "weekly": false,
-   "title": "어린이놀이시설 보험 행안부시스템 등록(한국교육시설안전원 배상책임공제 가입증서 확인)",
+   "title": "인계인수서 작성(실장)",
    "detail": "",
-   "category": "시설",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-01-05-r2-006",
+   "id": "d-2027-01-04-02",
+   "date": "2027-01-04",
+   "weekly": false,
+   "title": "출납원 인감변경 신고",
+   "detail": "",
+   "category": "세입",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-01-05-01",
    "date": "2027-01-05",
    "weekly": false,
-   "title": "1.1. 전입자·전출자 처리(근무일수 및 자기개발비 사용여부통보, 맞춤형복지, 4대 보험)",
+   "title": "1.1. 전출입 처리 점검(근무일수·맞춤형복지·4대보험)",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -295,22 +304,31 @@
    "id": "d-2027-01-05-02",
    "date": "2027-01-05",
    "weekly": false,
-   "title": "12월 기지급액 연가보상비, 초과근무 정액분 정산 및 잔여연가 저축",
+   "title": "12월 연가보상비·시간외 수당 정산 및 연가저축 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-05-r2-007",
+   "id": "d-2027-01-05-05",
+   "date": "2027-01-05",
+   "weekly": false,
+   "title": "12월 출납검사서 점검",
+   "detail": "",
+   "category": "세입",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-01-05-03",
    "date": "2027-01-05",
    "weekly": false,
    "title": "인사변동자 중요직무급확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-01-05-r2-008",
+   "id": "d-2027-01-05-04",
    "date": "2027-01-05",
    "weekly": false,
    "title": "공무원급여지급 시 중도입사자, 기간제교사 정근수당 확인",
@@ -319,52 +337,25 @@
    "source": "default"
   },
   {
-   "id": "d-2027-01-05-r2-009",
-   "date": "2027-01-05",
-   "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
-   "detail": "",
-   "category": "세입",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-01-06-r2-010",
+   "id": "d-2027-01-06-01",
    "date": "2027-01-06",
    "weekly": false,
-   "title": "시설 관리 각종 용역 검토(1개월 전 기한 만료 통보)",
+   "title": "시설용역 만료 점검(1개월 전 통보)",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-01-06-r2-011",
+   "id": "d-2027-01-06-02",
    "date": "2027-01-06",
    "weekly": false,
-   "title": "학교운영위원회 연간 운영계획안 수립",
+   "title": "학운위 연간운영계획 수립 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-01-06-03",
-   "date": "2027-01-06",
-   "weekly": false,
-   "title": "여비 지급",
-   "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-01-06-r2-012",
-   "date": "2027-01-06",
-   "weekly": false,
-   "title": "2026년 상시근로자 장애인고용현황 보고자료(공문 시행 시)",
-   "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-01-07-r2-013",
+   "id": "d-2027-01-07-01",
    "date": "2027-01-07",
    "weekly": false,
    "title": "겨울방학 중 시설보수",
@@ -376,22 +367,22 @@
    "id": "d-2027-01-07-02",
    "date": "2027-01-07",
    "weekly": false,
-   "title": "2027년 상반기(3.1.)교육공무직원 정기전보 근무희망조사 제출",
+   "title": "'27. 3.1.자 공무직 전보희망조서 제출 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-01-07-r2-014",
+   "id": "d-2027-01-07-03",
    "date": "2027-01-07",
    "weekly": false,
    "title": "방과후학교 위탁학교 입찰 준비",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-01-07-r2-015",
+   "id": "d-2027-01-07-04",
    "date": "2027-01-07",
    "weekly": false,
    "title": "연말정산 국세청 간소화서비스 오픈 전 급여담당자 나이스 확인(대상자, 비과세,기타소득,기타공제,기관공제 기부금 등)",
@@ -403,17 +394,17 @@
    "id": "d-2027-01-08-01",
    "date": "2027-01-08",
    "weekly": false,
-   "title": "나이스 급여 마감(10일)",
+   "title": "나이스 급여 마감(정근수당, 정기상여금)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-08-r2-016",
+   "id": "d-2027-01-08-02",
    "date": "2027-01-08",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
-   "detail": "(교원,기간제교사,지방공무원,통합급여직종 개인부담금 및 통합급여직종 기관부담금)",
+   "title": "보험 등 세외계좌 입금 확인",
+   "detail": "",
    "category": "세입",
    "source": "default"
   },
@@ -421,32 +412,14 @@
    "id": "d-2027-01-08-03",
    "date": "2027-01-08",
    "weekly": false,
-   "title": "2027학년도 예산안 작성(권장)",
+   "title": "'27학년도 예산안 작성(권장)",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
-   "id": "d-2027-01-08-r2-017",
+   "id": "d-2027-01-09-01",
    "date": "2027-01-08",
-   "weekly": false,
-   "title": "2026년 하반기 지방공무원 휴직자 복무상황 신고서 및 근무실태 점검결과 제출(공문 시행 시)",
-   "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-01-08-r2-018",
-   "date": "2027-01-08",
-   "weekly": false,
-   "title": "하반기 지방공무원 초과근무 및 유연근무 운영실태 자체점검결과 제출(공문 시행 시)",
-   "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-01-09-r2-019",
-   "date": "2027-01-09",
    "weekly": false,
    "title": "연간 기본운영비 전입금 통보",
    "detail": "",
@@ -454,79 +427,115 @@
    "source": "default"
   },
   {
-   "id": "d-2027-01-11-r2-020",
-   "date": "2027-01-11",
+   "id": "d-2027-01-08-04",
+   "date": "2027-01-08",
    "weekly": false,
-   "title": "2026년도 물품 증감 및 현재액 보고서, 2027년도 물품 수급관리계획서 제출(K-에듀파인 물품관리시스템)",
+   "title": "2026년 하반기 지방공무원 휴직자 복무상황 신고서 및 근무실태 점검결과 제출(공문 시행 시)",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-01-08-05",
+   "date": "2027-01-08",
+   "weekly": false,
+   "title": "하반기 지방공무원 초과근무 및 유연근무 운영실태 자체점검결과 제출(공문 시행 시)",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-01-04-09",
+   "date": "2027-01-10",
+   "weekly": true,
+   "title": "어린이놀이시설 보험 행안부 시스템 등록(한국교육시설안전원 배상책임공제 가입증서 확인)",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-01-11-r2-021",
+   "id": "d-2027-01-11-04",
    "date": "2027-01-11",
    "weekly": false,
-   "title": "12월 4대 보험 납부세 신고 및 납부(10일,자동이체)",
+   "title": "물품 증감·현재액('26) 및 수급계획('27) 제출 확인",
+   "detail": "",
+   "category": "물품",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-01-11-02",
+   "date": "2027-01-11",
+   "weekly": false,
+   "title": "12월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-11-r2-022",
+   "id": "d-2027-01-11-03",
    "date": "2027-01-11",
    "weekly": false,
-   "title": "12월 원천세 신고 및 납부(10일)",
+   "title": "12월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-12-r2-023",
+   "id": "d-2027-01-11-01",
+   "date": "2027-01-11",
+   "weekly": false,
+   "title": "2026년도 물품 증감 및 현재액 보고서, 2027년도 물품 수급관리계획서 제출(K-에듀파인 물품관리시스템)",
+   "detail": "",
+   "category": "물품",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-01-12-01",
    "date": "2027-01-12",
    "weekly": false,
-   "title": "하반기 업무추진비 사용내역 점검 실시 자료 제출(공문 시행 시)",
+   "title": "'26 하반기 업무추진비 점검·자료 제출 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-01-12-02",
    "date": "2027-01-12",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-01-12-r2-024",
+   "id": "d-2027-01-12-03",
    "date": "2027-01-12",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-01-13-r2-025",
+   "id": "d-2027-01-13-01",
    "date": "2027-01-13",
    "weekly": false,
-   "title": "제2·3종시설물 유지관리계획 제출(FMS)(공문 시행 시)",
+   "title": "제2·3종시설물 유지관리계획 제출(FMS)",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-01-14-r2-026",
+   "id": "d-2027-01-14-01",
    "date": "2027-01-14",
    "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-14-r2-027",
+   "id": "d-2027-01-14-02",
    "date": "2027-01-14",
    "weekly": false,
    "title": "방과후학교강사 고용보험 취득·상실신고(매월 15일까지)",
@@ -538,25 +547,25 @@
    "id": "d-2027-01-15-01",
    "date": "2027-01-15",
    "weekly": false,
-   "title": "2027학년도 예산 최종 검토(권장)",
+   "title": "'27학년도 예산 최종 검토(권장)",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
    "id": "d-2027-01-15-02",
    "date": "2027-01-15",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "대체인건비 등 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-15-r2-028",
+   "id": "d-2027-01-15-03",
    "date": "2027-01-15",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일, 고용산재포탈)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -565,31 +574,31 @@
    "id": "d-2027-01-15-04",
    "date": "2027-01-15",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-18-r2-029",
+   "id": "d-2027-01-18-01",
    "date": "2027-01-18",
    "weekly": false,
-   "title": "전년도 지방자치단체 교육투자 현황 자료 제출(공문 시행 시)",
+   "title": "전년도 지자체 교육투자 현황 제출 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-01-18-r2-030",
+   "id": "d-2027-01-18-02",
    "date": "2027-01-18",
    "weekly": false,
-   "title": "2026년 장애인근로자 현황 및 2027년도 고용계획 제출(공문 시행 시)",
+   "title": "'26년 장애인근로자 현황 및 '27년도 고용계획 제출 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-01-18-r2-031",
+   "id": "d-2027-01-18-03",
    "date": "2027-01-18",
    "weekly": false,
    "title": "장애인·노인·임산부 등 편의시설 설치 지원 수요조사(공문 시행 시)",
@@ -598,97 +607,97 @@
    "source": "default"
   },
   {
-   "id": "d-2027-01-19-r2-032",
+   "id": "d-2027-01-19-01",
    "date": "2027-01-19",
    "weekly": false,
-   "title": "교직원 연말정산 공제자료 등록 권한 부여(교육청->학교)",
+   "title": "교직원 연말정산 자료 등록 권한 부여 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-20-r2-033",
+   "id": "d-2027-01-20-01",
    "date": "2027-01-20",
    "weekly": false,
-   "title": "4대 보험 납부 고지 확인",
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-20-r2-034",
+   "id": "d-2027-01-20-02",
    "date": "2027-01-20",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-01-20-04",
+   "id": "d-2027-01-20-03",
    "date": "2027-01-20",
    "weekly": false,
-   "title": "2026년 교특회계 출납 정리 기한",
+   "title": "'26년 교특회계 출납 정리 기한",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-01-21-r2-035",
-   "date": "2027-01-21",
+   "id": "d-2027-01-21-01",
+   "date": "2027-01-20",
    "weekly": false,
-   "title": "물품 등록 및 정리",
+   "title": "물품 등록·정리 점검",
    "detail": "",
-   "category": "시설",
+   "category": "물품",
    "source": "default"
   },
   {
    "id": "d-2027-01-21-02",
    "date": "2027-01-21",
    "weekly": false,
-   "title": "매입처별 세금계산서 합계표 홈택스 제출(7월~12월)",
+   "title": "매입 세금계산서 합계표 제출 확인(7~12월)",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-01-22-r2-036",
+   "id": "d-2027-01-22-01",
    "date": "2027-01-22",
    "weekly": false,
-   "title": "4분기 초과근무 교육",
+   "title": "4분기 초과근무 교육 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-01-22-r2-037",
+   "id": "d-2027-01-22-02",
    "date": "2027-01-22",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-22-r2-038",
+   "id": "d-2027-01-22-03",
    "date": "2027-01-22",
    "weekly": false,
    "title": "하반기 지방공무원 초과근무 자체점검(공문 시행 시)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2027-01-25-01",
    "date": "2027-01-25",
    "weekly": false,
-   "title": "전년도 중소기업제품 구매실적 제출(공공구매종합정보망)",
+   "title": "'26년도 중소기업제품 구매실적 제출 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-01-25-r2-039",
+   "id": "d-2027-01-25-02",
    "date": "2027-01-25",
    "weekly": false,
    "title": "교직원 연말정산 본인 확인·마감 점검",
@@ -697,7 +706,7 @@
    "source": "default"
   },
   {
-   "id": "d-2027-01-25-r2-040",
+   "id": "d-2027-01-25-03",
    "date": "2027-01-25",
    "weekly": false,
    "title": "교직원 연말정산 공제자료 등록 권한 회수",
@@ -709,7 +718,7 @@
    "id": "d-2027-01-26-01",
    "date": "2027-01-26",
    "weekly": false,
-   "title": "신입생 수익자부담경비 납부방법신청 가정통신문",
+   "title": "신입생 수익자부담경비 납부 안내 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -720,25 +729,25 @@
    "weekly": false,
    "title": "신용카드 결제일",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-01-27-r2-041",
+   "id": "d-2027-01-27-02",
    "date": "2027-01-27",
    "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-28-r2-042",
+   "id": "d-2027-01-28-01",
    "date": "2027-01-28",
    "weekly": false,
-   "title": "1월 중대산업재해[안전보건도급협의체]",
+   "title": "1월 중대산업재해[안전보건 도급협의체]",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
@@ -747,32 +756,23 @@
    "weekly": false,
    "title": "학교회계 세출예산 집행률 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-01-28-03",
    "date": "2027-01-28",
    "weekly": false,
-   "title": "연말정산 나이스 최종 마감",
+   "title": "연말정산 나이스 최종 마감 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-28-r2-043",
-   "date": "2027-01-28",
-   "weekly": false,
-   "title": "학교회계 예산안 제출(학교운영위원회)",
-   "detail": "회계연도 개시 30일 전",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-01-29-r2-044",
+   "id": "d-2027-01-29-01",
    "date": "2027-01-29",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 통보(말일)",
+   "title": "방과후강사 (전)월보수액 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -781,7 +781,7 @@
    "id": "d-2027-01-29-02",
    "date": "2027-01-29",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -790,7 +790,7 @@
    "id": "d-2027-01-29-03",
    "date": "2027-01-29",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -799,16 +799,34 @@
    "id": "d-2027-01-29-04",
    "date": "2027-01-29",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-01-29-r2-045",
+   "id": "d-2027-01-29-05",
    "date": "2027-01-29",
    "weekly": false,
-   "title": "2.1.자 지방공무원 정기 호봉 승급",
+   "title": "2.1. 지방공무원 호봉승급 점검",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-01-28-04",
+   "date": "2027-01-29",
+   "weekly": false,
+   "title": "학교회계 예산안 제출(학운위, 회계연도 개시 30일 전)",
+   "detail": "",
+   "category": "예산",
+   "source": "default"
+  },
+  {
+   "id": "w-2027-01-31-01",
+   "date": "2027-01-31",
+   "weekly": true,
+   "title": "연말정산 분할정산 점검(전출예정 교원.공무직원 분할 불가)",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -819,29 +837,29 @@
    "weekly": false,
    "title": "학교회계 추경예산편성(집행잔액 및 이월금 파악)",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-01-02",
+   "date": "2027-02-01",
+   "weekly": false,
+   "title": "교실 및 특별실 재배치 점검",
+   "detail": "",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2027-02-01-03",
    "date": "2027-02-01",
    "weekly": false,
-   "title": "교실 및 특별실 재배치",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "시설",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-02-01-04",
-   "date": "2027-02-01",
-   "weekly": false,
-   "title": "직책급업무수행경비 지급",
-   "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-02-01-r2-046",
    "date": "2027-02-01",
    "weekly": false,
    "title": "새 학기 대비 화재예방 안전점검",
@@ -850,19 +868,19 @@
    "source": "default"
   },
   {
-   "id": "d-2027-02-02-r2-047",
+   "id": "d-2027-02-02-01",
    "date": "2027-02-02",
    "weekly": false,
-   "title": "공유재산 사용·수익허가(6개월 이상 학교운영위원회 심의)",
+   "title": "공유재산 사용수익허가(6개월 이상 학운위 심의)",
    "detail": "",
-   "category": "시설",
+   "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-02-02-r2-048",
+   "id": "d-2027-02-02-02",
    "date": "2027-02-02",
    "weekly": false,
-   "title": "새 학기 대비 시설 안전점검",
+   "title": "신학기 대비 시설 안전점검",
    "detail": "",
    "category": "시설",
    "source": "default"
@@ -871,22 +889,22 @@
    "id": "d-2027-02-02-03",
    "date": "2027-02-02",
    "weekly": false,
-   "title": "학교운영위원회 규정 정비(2월말까지)",
+   "title": "학운위 규정 정비 점검(2월말까지)",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-02-02-r2-049",
+   "id": "d-2027-02-02-04",
    "date": "2027-02-02",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-02-02-r2-050",
+   "id": "d-2027-02-02-05",
    "date": "2027-02-02",
    "weekly": false,
    "title": "설 명절휴가비 작업(공무원, 공무직)",
@@ -898,18 +916,27 @@
    "id": "d-2027-02-03-01",
    "date": "2027-02-03",
    "weekly": false,
-   "title": "2027.1.1.기준 지방공무원 승진후보자 명부 순위공개",
+   "title": "'27.1.31. 기준 지방공무원 승진후보자 명부 순위 공개 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2027-02-03-02",
    "date": "2027-02-03",
    "weekly": false,
-   "title": "근로소득/의료비 지급명세서 홈택스 제출",
+   "title": "근로소득/의료비 지급명세서 홈택스 제출 확인",
    "detail": "",
    "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-04-03",
+   "date": "2027-02-03",
+   "weekly": false,
+   "title": "여비 지급 확인",
+   "detail": "",
+   "category": "세출",
    "source": "default"
   },
   {
@@ -925,31 +952,40 @@
    "id": "d-2027-02-04-02",
    "date": "2027-02-04",
    "weekly": false,
-   "title": "연간 용역계약 체결",
+   "title": "연간 용역계약 체결 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-02-04-03",
-   "date": "2027-02-04",
-   "weekly": false,
-   "title": "여비 지급",
-   "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-02-05-r2-051",
+   "id": "d-2027-02-05-01",
    "date": "2027-02-05",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-02-05-r2-052",
+   "id": "d-2027-02-05-03",
+   "date": "2027-02-05",
+   "weekly": false,
+   "title": "연말정산 분할정산 세금 파악",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-05-04",
+   "date": "2027-02-05",
+   "weekly": false,
+   "title": "1월 출납검사서 점검",
+   "detail": "",
+   "category": "세입",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-05-02",
    "date": "2027-02-05",
    "weekly": false,
    "title": "연말정산 근로소득 지급명세서(급여 마감 전) 홈택스 제출 :급여 마감 후 신고파일 수정 불가",
@@ -958,109 +994,91 @@
    "source": "default"
   },
   {
-   "id": "d-2027-02-05-r2-053",
-   "date": "2027-02-05",
-   "weekly": false,
-   "title": "연말정산 분할정산세금파악, 나이스 입력(전출예정 교원 및 교육공무직원 분할 환급 및 분할 징수 불가)",
+   "id": "w-2027-02-07-01",
+   "date": "2027-02-07",
+   "weekly": true,
+   "title": "지급명세서 제출기한 안내: 근로소득 3.10.까지/ 사업소득 3.10.까지/ 퇴직소득 3.10.까지/ 기타소득 2월 말일까지",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-02-05-r2-054",
-   "date": "2027-02-05",
-   "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
-   "detail": "",
-   "category": "세입",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-02-10-r2-055",
+   "id": "d-2027-02-10-01",
    "date": "2027-02-10",
    "weekly": false,
-   "title": "원천세 신고 및 납부마감(10일)",
+   "title": "1월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-02-10-r2-056",
+   "id": "d-2027-02-10-02",
    "date": "2027-02-10",
    "weekly": false,
-   "title": "4대 보험 신고 및 납부마감(10일,자동이체)",
+   "title": "1월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-02-10-r2-057",
+   "id": "d-2027-02-10-03",
    "date": "2027-02-10",
    "weekly": false,
-   "title": "나이스 급여 마감(10일, 연말정산 결과 반영)",
+   "title": "나이스 급여 마감(연말정산반영, 명절휴가비)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-02-11-r2-058",
+   "id": "d-2027-02-11-01",
    "date": "2027-02-11",
    "weekly": false,
-   "title": "학교운영위원회 개최(2.23.까지): 본예산,추경,명시이월금,발전기금운용계획서 수립 포함",
-   "detail": "",
-   "category": "세입",
+   "title": "학운위 개최(2.23.까지 권장)",
+   "detail": "본예산,추경,명시이월,발전기금 운용계획 수립 포함",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-02-11-r2-059",
+   "id": "d-2027-02-11-02",
    "date": "2027-02-11",
    "weekly": false,
    "title": "학교발전기금 운용계획 수립(예결산소위원회 포함) 학교운영위원회 안건 심의",
    "detail": "(학교운영위원회 심의·의결 후 1개월 이내 공개)",
-   "category": "세입",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-02-11-r2-060",
-   "date": "2027-02-11",
-   "weekly": false,
-   "title": "새 학기 대비 시설점검",
-   "detail": "",
-   "category": "시설",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-02-12-r2-061",
-   "date": "2027-02-12",
-   "weekly": false,
-   "title": "급식 입찰공고",
-   "detail": "",
-   "category": "지출",
+   "category": "학운위",
    "source": "default"
   },
   {
    "id": "d-2027-02-12-02",
    "date": "2027-02-12",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-02-12-r2-062",
+   "id": "d-2027-02-12-01",
    "date": "2027-02-12",
    "weekly": false,
-   "title": "전년도 부서별 생산 기록물 정리완료(재분류·분류·편철, 권장)",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-02-12-r2-063",
+   "id": "d-2027-02-12-03",
    "date": "2027-02-12",
    "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "title": "'26년도 부서별 기록물 정리 점검(권장)",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-12-04",
+   "date": "2027-02-12",
+   "weekly": false,
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1069,34 +1087,34 @@
    "id": "d-2027-02-15-01",
    "date": "2027-02-15",
    "weekly": false,
-   "title": "녹색제품 구매이행계획 제출",
-   "detail": "(https://ecosq.or.kr 직접 입력)(공문 시행 시)",
-   "category": "지출",
+   "title": "녹색제품 구매이행계획 제출 확인",
+   "detail": "",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-02-15-02",
    "date": "2027-02-15",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "대체인건비 등 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-02-15-r2-064",
+   "id": "d-2027-02-15-03",
    "date": "2027-02-15",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-02-16-r2-065",
+   "id": "d-2027-02-16-01",
    "date": "2027-02-16",
    "weekly": false,
-   "title": "해빙기 교육시설 안전점검 결과 제출(교육시설통합정보시스템 입력)(공문 시행 시)",
+   "title": "해빙기 시설 안전점검 결과 제출 확인",
    "detail": "",
    "category": "시설",
    "source": "default"
@@ -1105,7 +1123,7 @@
    "id": "d-2027-02-17-01",
    "date": "2027-02-17",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1114,9 +1132,9 @@
    "id": "d-2027-02-18-01",
    "date": "2027-02-18",
    "weekly": false,
-   "title": "인증신제품(NEP) 구매실적 및 구매계획 제출(시스템 입력 및 자료집계)",
+   "title": "인증신제품(NEP) 구매실적·계획 제출 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
@@ -1125,86 +1143,86 @@
    "weekly": false,
    "title": "학교회계 세출예산 집행률 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-02-22-r2-066",
-   "date": "2027-02-22",
-   "weekly": false,
-   "title": "하반기 교육공무직원 및 특수직군 근무성적평가 계획 수립(말일까지)",
+   "id": "w-2027-02-21-01",
+   "date": "2027-02-21",
+   "weekly": true,
+   "title": "'27학년도 예산 학운위 심의 완료(회계연도 개시 5일 전까지, 심의완료 후 '27학년도 예산 확정)",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-02-22-r2-067",
+   "id": "d-2027-02-22-01",
    "date": "2027-02-22",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "'26학년도 하반기 공무직 평가 계획 수립 점검(말일까지)",
    "detail": "",
-   "category": "지출",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-02-22-r2-068",
+   "id": "d-2027-02-22-02",
    "date": "2027-02-22",
    "weekly": false,
-   "title": "물품재물조사 실시(공문 시행 시)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "시설",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-02-22-r2-069",
+   "id": "d-2027-02-23-01",
    "date": "2027-02-22",
    "weekly": false,
-   "title": "4대 보험 납부 고지 확인(20일)",
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-22-03",
+   "date": "2027-02-22",
+   "weekly": false,
+   "title": "물품재물조사 실시",
+   "detail": "",
+   "category": "물품",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-22-04",
+   "date": "2027-02-22",
+   "weekly": false,
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-02-23-r2-070",
-   "date": "2027-02-23",
-   "weekly": false,
-   "title": "물품 등록 및 정리",
-   "detail": "",
-   "category": "시설",
    "source": "default"
   },
   {
    "id": "d-2027-02-23-02",
    "date": "2027-02-23",
    "weekly": false,
-   "title": "학교운영위원회 구성 계획 수립",
+   "title": "학운위 구성 계획 수립 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
    "id": "d-2027-02-23-03",
    "date": "2027-02-23",
    "weekly": false,
-   "title": "학교운영위원회 활동사항 보고서 작성 및 공개",
+   "title": "학운위 활동상황 보고서 작성 및 공개",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-02-23-r2-071",
-   "date": "2027-02-23",
-   "weekly": false,
-   "title": "2027학년도 예산 학교운영위원회 심의 완료 (회계연도개시 5일전까지)",
-   "detail": "심의 완료 후 27학년도 예산 확정",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-02-24-r2-072",
+   "id": "d-2027-02-24-05",
    "date": "2027-02-24",
    "weekly": false,
-   "title": "3.1. 발령 전 4대 보험 보수총액신고서 제출[건강보험(3.10.까지),고용산재(3.15.까지)]",
+   "title": "건강·고용·산재보험 보수총액 신고 점검(3.1. 발령 전)",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1219,28 +1237,28 @@
    "source": "default"
   },
   {
-   "id": "d-2027-02-24-r2-073",
+   "id": "d-2027-02-24-03",
    "date": "2027-02-24",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-02-24-r2-074",
+   "id": "d-2027-02-24-01",
    "date": "2027-02-24",
    "weekly": false,
-   "title": "2027학년도 배치도로 교육시설통합정보시스템 공간현황 및 냉난방기 중앙제어 실명 변경",
+   "title": "3.1. 발령 전 4대 보험 보수총액신고서 제출[건강보험(3.10.까지),고용산재(3.15.까지)]",
    "detail": "",
-   "category": "시설",
+   "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-02-25-r2-075",
+   "id": "d-2027-02-25-01",
    "date": "2027-02-25",
    "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1249,7 +1267,7 @@
    "id": "d-2027-02-25-02",
    "date": "2027-02-25",
    "weekly": false,
-   "title": "공무직 근속연수 재산정(3월)",
+   "title": "공무직 근속연수 점검(3월)",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1260,68 +1278,68 @@
    "weekly": false,
    "title": "학교회계 세출예산 집행률 점검",
    "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-02-25-r2-076",
-   "date": "2027-02-25",
-   "weekly": false,
-   "title": "교육급여 졸업생 중지처리(고)",
-   "detail": "",
-   "category": "급여",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-02-25-04",
    "date": "2027-02-25",
    "weekly": false,
-   "title": "2월 중대산업재해[안전보건 도급 협의체]",
+   "title": "교육급여 졸업생 중지 처리 점검(고)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-02-25-r2-077",
+   "id": "d-2027-02-25-05",
    "date": "2027-02-25",
    "weekly": false,
-   "title": "현업업무종사자 반기별 정기교육 이수(9월~2월까지)",
+   "title": "2월 중대산업재해[안전보건 도급협의체]",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-25-07",
+   "date": "2027-02-25",
+   "weekly": false,
+   "title": "재정보증보험 갱신 확인",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-25-08",
+   "date": "2027-02-25",
+   "weekly": false,
+   "title": "정기예금 해지 확인(회계말)",
+   "detail": "",
+   "category": "세입",
    "source": "default"
   },
   {
    "id": "d-2027-02-26-01",
    "date": "2027-02-26",
    "weekly": false,
-   "title": "2026학년도 예산 마감",
-   "detail": "2027. 2. 26.(금): 회계연도 종료 전(원인행위,징수결의)마감:종료일 2027. 2. 28.(일)",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-02-26-02",
-   "date": "2027-02-26",
-   "weekly": false,
-   "title": "최종추경 이후 목적사업비 교부시 간주추경 처리",
+   "title": "'26학년도 예산 마감 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
    "id": "d-2027-02-26-03",
    "date": "2027-02-26",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "최종추경 후 목적사업비 간주추경 점검",
    "detail": "",
-   "category": "급여",
+   "category": "예산",
    "source": "default"
   },
   {
    "id": "d-2027-02-26-04",
    "date": "2027-02-26",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1330,76 +1348,85 @@
    "id": "d-2027-02-26-05",
    "date": "2027-02-26",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-02-26-r2-078",
+   "id": "d-2027-02-26-06",
    "date": "2027-02-26",
    "weekly": false,
-   "title": "전보 교육공무직원 서류 이관",
-   "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-02-26-r2-079",
-   "date": "2027-02-26",
-   "weekly": false,
-   "title": "3.1.자 지방공무원 정기 호봉 승급",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-02-26-r2-080",
+   "id": "d-2027-02-26-07",
    "date": "2027-02-26",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 통보",
+   "title": "전보 공무직 서류이관 확인",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2027-02-26-08",
    "date": "2027-02-26",
    "weekly": false,
-   "title": "기타소득 지급명세서 제출 마감",
+   "title": "3.1. 지방공무원 호봉승급 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-02-26-r2-081",
+   "id": "d-2027-02-26-09",
    "date": "2027-02-26",
    "weekly": false,
-   "title": "학교발전기금,세외 출납 마감",
+   "title": "방과후강사 (전)월보수액 신고 확인",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-26-10",
+   "date": "2027-02-26",
+   "weekly": false,
+   "title": "기타소득 지급명세서 제출 마감 점검",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-26-11",
+   "date": "2027-02-26",
+   "weekly": false,
+   "title": "발전기금, 세외 출납마감 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-02-26-r2-082",
+   "id": "d-2027-02-26-02",
    "date": "2027-02-26",
    "weekly": false,
-   "title": "교육급여 졸업생 중지처리 점검(고)",
+   "title": "2027. 2. 26.(금): 회계연도 종료 전(원인행위,징수결의)마감:종료일 2027. 2. 28.(일)",
    "detail": "",
-   "category": "급여",
+   "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-02-26-r2-083",
+   "id": "d-2027-02-26-13",
    "date": "2027-02-26",
    "weekly": false,
    "title": "학교보안관 운영지원비 명시이월확정 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-02-27-r2-084",
+   "id": "d-2027-02-27-01",
    "date": "2027-02-27",
    "weekly": false,
    "title": "지급명세서 제출 기한 안내: 근로소득 3.10.까지 / 사업소득 3.10.까지 / 퇴직소득 3.10.까지 / 기타소득 2월 말일까지",
@@ -1408,11 +1435,38 @@
    "source": "default"
   },
   {
+   "id": "w-2027-02-28-01",
+   "date": "2027-02-28",
+   "weekly": true,
+   "title": "'26학년도 회계연도 종료일",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-24-04",
+   "date": "2027-02-28",
+   "weekly": true,
+   "title": "'27학년도 배치도로 교육시설통합정보망 공간현황 및 냉난방기 중앙제어 실명 변경",
+   "detail": "",
+   "category": "시설",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-02-25-06",
+   "date": "2027-02-28",
+   "weekly": true,
+   "title": "현업업무종사자 반기별 정기 교육 이수(12시간, 9월~2월까지)",
+   "detail": "",
+   "category": "시설",
+   "source": "default"
+  },
+  {
    "id": "d-2027-03-02-01",
    "date": "2027-03-02",
    "weekly": false,
-   "title": "스쿨뱅킹 기초작업",
-   "detail": "(신입생 등록 및 진급처리)",
+   "title": "스쿨뱅킹 기초작업(신입생 등록·진급)",
+   "detail": "",
    "category": "세입",
    "source": "default"
   },
@@ -1420,16 +1474,16 @@
    "id": "d-2027-03-02-02",
    "date": "2027-03-02",
    "weekly": false,
-   "title": "직책급업무추진비지급",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-03-02-03",
    "date": "2027-03-02",
    "weekly": false,
-   "title": "신규교육공무직원 근속연수 산정",
+   "title": "신규 공무직 근속연수 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1438,7 +1492,7 @@
    "id": "d-2027-03-02-04",
    "date": "2027-03-02",
    "weekly": false,
-   "title": "세입세출외현금이월",
+   "title": "세입세출외현금 이월 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -1447,22 +1501,22 @@
    "id": "d-2027-03-02-05",
    "date": "2027-03-02",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-03-02-06",
    "date": "2027-03-02",
    "weekly": false,
-   "title": "소방계획서 변경[실별 관리(화기)책임자 지정",
+   "title": "소방계획 변경·실별 화기책임자 지정 점검",
    "detail": "",
-   "category": "시설",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-03-02-r2-085",
+   "id": "d-2027-03-02-07",
    "date": "2027-03-02",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
@@ -1471,28 +1525,19 @@
    "source": "default"
   },
   {
-   "id": "d-2027-03-02-r2-086",
+   "id": "d-2027-03-02-08",
    "date": "2027-03-02",
    "weekly": false,
    "title": "학교운영위원회 선출 홍보",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-03-02-r2-087",
-   "date": "2027-03-02",
-   "weekly": false,
-   "title": "학교운영위원회 선출위원회 구성(3.10.이전까지)",
-   "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-03-03-r2-088",
+   "id": "d-2027-03-03-01",
    "date": "2027-03-03",
    "weekly": false,
-   "title": "3.1. 전입자·전출자 처리(근무일수 통보, 맞춤형복지, 4대 보험)",
+   "title": "3.1. 전출입 처리 점검(근무일수·맞춤형복지·4대보험)",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1502,26 +1547,35 @@
    "date": "2027-03-03",
    "weekly": false,
    "title": "인계인수서 작성(학교장 변경시)",
-   "detail": "은행 대표자 변경신청",
-   "category": "관리자",
+   "detail": "은행 대표자 변경 신청",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2027-03-03-03",
    "date": "2027-03-03",
    "weekly": false,
-   "title": "학교운영위원회 선출공고(선출관리위원회)",
+   "title": "학운위 선출공고",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-03-03-r2-089",
+   "id": "d-2027-03-03-05",
+   "date": "2027-03-03",
+   "weekly": false,
+   "title": "여비 지급 확인",
+   "detail": "",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-03-03-04",
    "date": "2027-03-03",
    "weekly": false,
    "title": "교육공무직원 수당관련 인사정비확인(담임수당, 보직수당,원로교사,시간선택제교사 여부)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
@@ -1534,16 +1588,25 @@
    "source": "default"
   },
   {
-   "id": "d-2027-03-05-r2-090",
+   "id": "d-2027-03-05-03",
    "date": "2027-03-05",
    "weekly": false,
-   "title": "전보 교육공무직원 서류 이관",
+   "title": "2월 출납검사서 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-03-05-r2-091",
+   "id": "d-2027-03-05-04",
+   "date": "2027-03-05",
+   "weekly": false,
+   "title": "학운위 입후보자 등록 점검(~3.11.까지)",
+   "detail": "",
+   "category": "학운위",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-03-05-02",
    "date": "2027-03-05",
    "weekly": false,
    "title": "교육공무직원 전보자 인사기록카드,퇴직금 이관 점검",
@@ -1552,21 +1615,21 @@
    "source": "default"
   },
   {
-   "id": "d-2027-03-05-r2-092",
-   "date": "2027-03-05",
-   "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
+   "id": "w-2027-03-07-01",
+   "date": "2027-03-07",
+   "weekly": true,
+   "title": "학운위 선출 공고",
    "detail": "",
-   "category": "세입",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-03-05-03",
-   "date": "2027-03-05",
-   "weekly": false,
-   "title": "학교운영위원회 입후보자 등록(~3.11.까지)",
+   "id": "d-2027-03-02-09",
+   "date": "2027-03-07",
+   "weekly": true,
+   "title": "학운위 선출위원회 구성(3.10.이전까지)",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
@@ -1575,32 +1638,32 @@
    "weekly": false,
    "title": "현장체험학습 전세버스 계약 준비",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-03-09-r2-093",
+   "id": "d-2027-03-09-01",
    "date": "2027-03-09",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-03-10-r2-094",
+   "id": "d-2027-03-10-01",
    "date": "2027-03-10",
    "weekly": false,
-   "title": "2월 원천세 신고 및 납부마감(10일,자동이체,분할환급 주의)",
+   "title": "2월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-03-10-r2-095",
+   "id": "d-2027-03-10-02",
    "date": "2027-03-10",
    "weekly": false,
-   "title": "2월 4대 보험 신고 및 납부마감(10일)",
+   "title": "2월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1609,7 +1672,7 @@
    "id": "d-2027-03-10-03",
    "date": "2027-03-10",
    "weekly": false,
-   "title": "나이스 급여 마감",
+   "title": "나이스 급여 마감(성과상여금)",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1618,13 +1681,13 @@
    "id": "d-2027-03-10-04",
    "date": "2027-03-10",
    "weekly": false,
-   "title": "근로(의료), 사업, 퇴직소득 지급명세서 제출 마감",
+   "title": "근로(의료), 사업, 퇴직소득 지급명세서 제출 마감 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-03-10-r2-096",
+   "id": "d-2027-03-10-05",
    "date": "2027-03-10",
    "weekly": false,
    "title": "건강보험 보수총액 신고 마감(공무원,공무직)",
@@ -1636,49 +1699,49 @@
    "id": "d-2027-03-11-01",
    "date": "2027-03-11",
    "weekly": false,
-   "title": "학교운영위원회 입후보자 결격 조회(선거공보 전)",
+   "title": "학운위 입후보자 결격 조회(선거공보 전)",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
    "id": "d-2027-03-11-02",
    "date": "2027-03-11",
    "weekly": false,
-   "title": "학교운영위원회 선거공보(등록마감일-투표 전일)",
+   "title": "학운위 선거공보(등록마감일-투표 전일)",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-03-12-r2-097",
+   "id": "d-2027-03-12-01",
    "date": "2027-03-12",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-03-12-02",
    "date": "2027-03-12",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-03-12-r2-098",
+   "id": "d-2027-03-12-03",
    "date": "2027-03-12",
    "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-03-12-r2-099",
+   "id": "d-2027-03-12-04",
    "date": "2027-03-12",
    "weekly": false,
    "title": "2월 퇴직, 기간제교원 퇴직금지급 마감일점검(지급방법주의!, 만 55세미만 여부 확인)",
@@ -1690,34 +1753,34 @@
    "id": "d-2027-03-15-01",
    "date": "2027-03-15",
    "weekly": false,
-   "title": "대체인건비 등 신청(지방공무원,교육공무직원)",
+   "title": "대체인건비 등 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-03-15-r2-100",
+   "id": "d-2027-03-15-02",
    "date": "2027-03-15",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-03-15-r2-101",
+   "id": "d-2027-03-15-03",
    "date": "2027-03-15",
    "weekly": false,
-   "title": "고용·산재보험 보수총액 신고 마감(방과후학교강사 포함)",
+   "title": "고용·산재 보수총액 신고 마감 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-03-16-r2-102",
+   "id": "d-2027-03-16-01",
    "date": "2027-03-16",
    "weekly": false,
-   "title": "2026년도 교육시설 시행/실행계획 결과 제출(교육시설통합정보시스템)(공문 시행 시)",
+   "title": "'26년도 교육시설 시행/실행 계획 결과 제출 확인",
    "detail": "",
    "category": "시설",
    "source": "default"
@@ -1726,7 +1789,7 @@
    "id": "d-2027-03-17-01",
    "date": "2027-03-17",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1735,25 +1798,34 @@
    "id": "d-2027-03-17-02",
    "date": "2027-03-17",
    "weekly": false,
-   "title": "학부모총회 및 학부모위원 선거(교원위원 선출),당선자 공고(~3.17.)(임기만료일 10일 이전)",
+   "title": "학부모총회·학부모/교원위원 선출 점검 ※ 당선 공고: 3.17.까지(임기만료 10일 전)",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
    "id": "d-2027-03-19-01",
    "date": "2027-03-19",
    "weekly": false,
-   "title": "2026학년도 학교회계 및 발전기금 출납 마감",
-   "detail": "3.20. 폐쇄일",
+   "title": "'26학년도 학교회계 및 발전기금 출납 마감 점검",
+   "detail": "발전기금 이월금 징수: 3.1.~3.20.",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-03-19-r2-103",
+   "id": "d-2027-03-19-03",
    "date": "2027-03-19",
    "weekly": false,
    "title": "발전기금 이월금징수(3.1~3. 20) 21일을 넘기지 않음",
+   "detail": "",
+   "category": "세입",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-03-19-02",
+   "date": "2027-03-20",
+   "weekly": false,
+   "title": "3.20. 출납폐쇄일",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -1768,91 +1840,127 @@
    "source": "default"
   },
   {
-   "id": "d-2027-03-22-r2-104",
+   "id": "d-2027-03-22-02",
    "date": "2027-03-22",
    "weekly": false,
-   "title": "학교발전기금 결산보고(학교운영위원회 심의)",
+   "title": "발전기금 결산보고(학운위 심의)",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-03-22-r2-105",
+   "id": "d-2027-03-22-03",
    "date": "2027-03-22",
    "weekly": false,
-   "title": "4대 보험료 납부 고지 확인(20일)",
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-03-22-r2-106",
+   "id": "d-2027-03-22-04",
    "date": "2027-03-22",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-03-22-05",
+   "date": "2027-03-22",
+   "weekly": false,
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
    "source": "default"
   },
   {
    "id": "d-2027-03-23-01",
    "date": "2027-03-23",
    "weekly": false,
-   "title": "학교운영위원회 지역위원 선출(~3.30.까지)(임기만료일 전일)",
+   "title": "학운위 지역위원 선출(~3.30.까지, 임기만료일 전일)",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
    "id": "d-2027-03-24-01",
    "date": "2027-03-24",
    "weekly": false,
-   "title": "2027학년도 행정관련 교직원 교육",
-   "detail": "예산,업무추진비 교육 / 상반기 보안교육 실시(전 교직원 연 2회) / 1분기 초과근무 교육",
-   "category": "관리자",
+   "title": "'27학년도 행정관련 교직원 교육",
+   "detail": "",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-03-25-r2-107",
+   "id": "d-2027-03-24-02",
+   "date": "2027-03-24",
+   "weekly": false,
+   "title": "예산, 업무추진비 교육",
+   "detail": "",
+   "category": "예산",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-03-24-03",
+   "date": "2027-03-24",
+   "weekly": false,
+   "title": "상반기 보안교육 실시(전 교직원 연 2회)",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-03-24-04",
+   "date": "2027-03-24",
+   "weekly": false,
+   "title": "1분기 초과근무 교육 점검",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-03-25-01",
    "date": "2027-03-25",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-03-25-r2-108",
+   "id": "d-2027-03-25-02",
    "date": "2027-03-25",
    "weekly": false,
-   "title": "상반기 물품 공동구매 대상 파악을 위한 수요조사 제출(공문 시행 시)",
+   "title": "'27년 상반기 물품 공동구매 수요조사 제출 확인",
    "detail": "",
-   "category": "지출",
+   "category": "물품",
    "source": "default"
   },
   {
-   "id": "d-2027-03-26-r2-109",
+   "id": "d-2027-03-26-01",
    "date": "2027-03-26",
    "weekly": false,
-   "title": "물품 등록 및 정리(권장)",
+   "title": "물품 등록·정리 점검",
    "detail": "",
-   "category": "시설",
+   "category": "물품",
    "source": "default"
   },
   {
-   "id": "d-2027-03-26-r2-110",
+   "id": "d-2027-03-26-02",
    "date": "2027-03-26",
    "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-03-26-r2-111",
+   "id": "d-2027-03-26-03",
    "date": "2027-03-26",
    "weekly": false,
-   "title": "상반기 교육시설통합정보시스템 시설현황 정기조사(공문 시행 시)",
+   "title": "'27년 상반기 교육시설통합정보시스템 시설 현황 정기조사",
    "detail": "",
    "category": "시설",
    "source": "default"
@@ -1863,16 +1971,16 @@
    "weekly": false,
    "title": "신용카드 결제일",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-03-29-02",
    "date": "2027-03-29",
    "weekly": false,
-   "title": "3월 중대산업재해[안전보건 도급 협의체], 및 1분기 합동점검",
+   "title": "3월 중대산업재해[안전보건 도급협의체] 및 1분기 합동점검",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
@@ -1885,46 +1993,46 @@
    "source": "default"
   },
   {
-   "id": "d-2027-03-30-r2-112",
+   "id": "d-2027-03-30-02",
    "date": "2027-03-30",
    "weekly": false,
-   "title": "4.1.자 지방공무원 정기 호봉 승급",
+   "title": "4.1. 지방공무원 호봉승급 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-03-30-r2-113",
+   "id": "d-2027-03-30-03",
    "date": "2027-03-30",
    "weekly": false,
-   "title": "학교발전기금 접수내역 학교운영위원회 보고 및 공개(4분기)",
+   "title": "학교발전기금 접수내역 학운위 보고 및 공개(4분기)",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-03-30-r2-114",
+   "id": "d-2027-03-30-04",
    "date": "2027-03-30",
    "weekly": false,
    "title": "2027년 1분기 지방공무원 휴직자 복무상황 보고(공문 시행 시)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2027-03-31-01",
    "date": "2027-03-31",
    "weekly": false,
-   "title": "학교운영위원회 지역위원 당선자 공고",
+   "title": "학운위 지역위원 당선자 공고",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
    "id": "d-2027-03-31-02",
    "date": "2027-03-31",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1933,7 +2041,7 @@
    "id": "d-2027-03-31-03",
    "date": "2027-03-31",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1942,16 +2050,25 @@
    "id": "d-2027-03-31-04",
    "date": "2027-03-31",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-03-31-r2-115",
+   "id": "d-2027-03-31-05",
    "date": "2027-03-31",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 신고",
+   "title": "방과후강사 (전)월보수액 신고 확인",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-03-31-06",
+   "date": "2027-03-31",
+   "weekly": false,
+   "title": "건강보험 보수총액 신고 마감 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -1960,36 +2077,27 @@
    "id": "d-2027-04-01-01",
    "date": "2027-04-01",
    "weekly": false,
-   "title": "직책급업무수행경비 지급",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-04-01-r2-116",
+   "id": "d-2027-04-01-02",
    "date": "2027-04-01",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-04-02-01",
-   "date": "2027-04-02",
-   "weekly": false,
-   "title": "여비 지급",
+   "id": "w-2027-04-04-01",
+   "date": "2027-04-04",
+   "weekly": true,
+   "title": "학운위 위원장·부위원장 선출 점검(임기 개시 15일 내, 예결산소위, 학교급식소위 구성)",
    "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-04-05-r2-117",
-   "date": "2027-04-05",
-   "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
-   "detail": "",
-   "category": "세입",
+   "category": "학운위",
    "source": "default"
   },
   {
@@ -2002,28 +2110,37 @@
    "source": "default"
   },
   {
+   "id": "d-2027-04-05-01",
+   "date": "2027-04-05",
+   "weekly": false,
+   "title": "3월 출납검사서 점검",
+   "detail": "",
+   "category": "세입",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-04-02-01",
+   "date": "2027-04-05",
+   "weekly": false,
+   "title": "여비 지급 확인",
+   "detail": "",
+   "category": "세출",
+   "source": "default"
+  },
+  {
    "id": "d-2027-04-06-01",
    "date": "2027-04-06",
    "weekly": false,
-   "title": "학교운영위원회 회의 개최(~4.15전까지)",
-   "detail": "26학년도 학교운영위원회 활동상황보고서 보고 / 26학년도 간주추경 보고(간주추경 있을 시)",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-04-06-r2-118",
-   "date": "2027-04-06",
-   "weekly": false,
-   "title": "위원장·부위원장 선출(임기개시일부터 15일 이내)[예결산소위원회 , 학교급식소위원회 구성]",
+   "title": "학운위 회의 개최(~4.15.까지, '26학년도 학운위 활동상황 보고서 보고, '26학년도 간주추경 보고(간주추경 있을 시))",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-04-07-r2-119",
+   "id": "d-2027-04-07-01",
    "date": "2027-04-07",
    "weekly": false,
-   "title": "학교발전기금 인계인수서(운영위원장 변경 시)",
+   "title": "발전기금 인계인수서(학운위원장 변경 시)",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -2038,12 +2155,12 @@
    "source": "default"
   },
   {
-   "id": "d-2027-04-08-r2-120",
+   "id": "d-2027-04-08-01",
    "date": "2027-04-08",
    "weekly": false,
-   "title": "졸업앨범계약(학교운영위원회 심의및제작계획 수립 이후)",
+   "title": "졸업앨범 계약(학운위 심의 확인, 제작계획 수립 이후)",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
@@ -2052,23 +2169,23 @@
    "weekly": false,
    "title": "현장체험학습 전세버스 계약",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-04-09-r2-121",
+   "id": "d-2027-04-09-01",
    "date": "2027-04-09",
    "weekly": false,
-   "title": "나이스 급여 마감(10일, 건강·고용·연말정산 반영)",
+   "title": "나이스 급여 마감(건강·고용 보수월액 변경 및 연말정산반영)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-04-09-r2-122",
+   "id": "d-2027-04-09-02",
    "date": "2027-04-09",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -2077,79 +2194,79 @@
    "id": "d-2027-04-12-01",
    "date": "2027-04-12",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-04-12-r2-123",
+   "id": "d-2027-04-12-02",
    "date": "2027-04-12",
    "weekly": false,
-   "title": "3월 4대 보험 신고 및 납부마감(10일)",
+   "title": "3월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-04-12-r2-124",
+   "id": "d-2027-04-12-03",
    "date": "2027-04-12",
    "weekly": false,
-   "title": "3월 원천세 신고 및 납부(10일)",
+   "title": "3월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-04-13-r2-125",
+   "id": "d-2027-04-13-01",
    "date": "2027-04-13",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-04-13-02",
    "date": "2027-04-13",
    "weekly": false,
-   "title": "학교운영위원회 구성 결과 홍보",
+   "title": "학운위 구성 결과 홍보",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-04-14-r2-126",
+   "id": "d-2027-04-14-01",
    "date": "2027-04-14",
    "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-04-15-r2-127",
+   "id": "d-2027-04-15-01",
    "date": "2027-04-15",
    "weekly": false,
-   "title": "2027년도 상반기 정수물품 배정정수 정비 안내(공문 시행 시)",
+   "title": "'27년 상반기 정수물품 배정정수 점검",
    "detail": "",
-   "category": "시설",
+   "category": "물품",
    "source": "default"
   },
   {
-   "id": "d-2027-04-15-r2-128",
+   "id": "d-2027-04-15-02",
    "date": "2027-04-15",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "대체인건비 등 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-04-15-r2-129",
+   "id": "d-2027-04-15-03",
    "date": "2027-04-15",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2158,18 +2275,18 @@
    "id": "d-2027-04-16-01",
    "date": "2027-04-16",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-04-16-r2-130",
+   "id": "d-2027-04-16-02",
    "date": "2027-04-16",
    "weekly": false,
    "title": "교육공무직원 교육부실태조사 자료 제출(공문 시행 시)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
@@ -2182,37 +2299,46 @@
    "source": "default"
   },
   {
-   "id": "d-2027-04-20-r2-131",
+   "id": "d-2027-04-20-01",
    "date": "2027-04-20",
    "weekly": false,
-   "title": "4대 보험 납부 고지서 확인",
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-04-20-r2-132",
+   "id": "d-2027-04-20-02",
    "date": "2027-04-20",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-04-21-r2-133",
+   "id": "d-2027-04-20-03",
+   "date": "2027-04-20",
+   "weekly": false,
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-04-21-01",
    "date": "2027-04-21",
    "weekly": false,
-   "title": "학교 불법촬영 점검(연 2회)",
+   "title": "학교 불법촬영 점검(연2회)",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-04-23-r2-134",
+   "id": "d-2027-04-23-01",
    "date": "2027-04-23",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2221,7 +2347,7 @@
    "id": "d-2027-04-26-01",
    "date": "2027-04-26",
    "weekly": false,
-   "title": "냉방기 청소 및 시운전(점검)",
+   "title": "냉방기 청소 및 시운전(권장)",
    "detail": "",
    "category": "시설",
    "source": "default"
@@ -2230,36 +2356,36 @@
    "id": "d-2027-04-27-01",
    "date": "2027-04-27",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-04-27-r2-135",
+   "id": "d-2027-04-27-02",
    "date": "2027-04-27",
    "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-04-28-r2-136",
+   "id": "d-2027-04-28-01",
    "date": "2027-04-28",
    "weekly": false,
-   "title": "물품 등록 및 정리",
+   "title": "물품 등록·정리 점검",
    "detail": "",
-   "category": "시설",
+   "category": "물품",
    "source": "default"
   },
   {
    "id": "d-2027-04-28-02",
    "date": "2027-04-28",
    "weekly": false,
-   "title": "4월 중대산업재해[안전보건 도급 협의체]",
+   "title": "4월 중대산업재해[안전보건 도급협의체]",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
@@ -2268,41 +2394,41 @@
    "weekly": false,
    "title": "학교회계 세출예산 집행률 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-04-29-01",
    "date": "2027-04-29",
    "weekly": false,
-   "title": "공무직 근속연수 재산정(5월)",
+   "title": "공무직 근속연수 점검(5월)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-04-29-r2-137",
+   "id": "d-2027-04-29-02",
    "date": "2027-04-29",
    "weekly": false,
-   "title": "5.1.자 지방공무원 정기 호봉 승급",
+   "title": "5.1. 지방공무원 호봉승급 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-04-29-r2-138",
+   "id": "d-2027-04-29-03",
    "date": "2027-04-29",
    "weekly": false,
-   "title": "2026학년도 결산서 학교운영위원회 제출 최종 확인",
+   "title": "'26학년도 결산서 운영위 제출 최종 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
    "id": "d-2027-04-30-01",
    "date": "2027-04-30",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2311,7 +2437,7 @@
    "id": "d-2027-04-30-02",
    "date": "2027-04-30",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2320,16 +2446,16 @@
    "id": "d-2027-04-30-03",
    "date": "2027-04-30",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-04-30-r2-139",
+   "id": "d-2027-04-30-04",
    "date": "2027-04-30",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 신고",
+   "title": "방과후강사 (전)월보수액 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2347,67 +2473,76 @@
    "id": "d-2027-05-04-02",
    "date": "2027-05-04",
    "weekly": false,
-   "title": "직책급업무수행경비 지급",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-05-04-r2-140",
-   "date": "2027-05-04",
-   "weekly": false,
-   "title": "공무직 현원 변동 보고",
-   "detail": "",
-   "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-05-06-r2-141",
-   "date": "2027-05-06",
-   "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
-   "detail": "",
-   "category": "세입",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-05-06-02",
-   "date": "2027-05-06",
+   "date": "2027-05-04",
    "weekly": false,
-   "title": "여비 지급",
+   "title": "여비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-05-07-r2-142",
-   "date": "2027-05-07",
+   "id": "d-2027-05-04-03",
+   "date": "2027-05-04",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "공무직 현원 변동 보고",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-05-06-01",
+   "date": "2027-05-06",
+   "weekly": false,
+   "title": "4월 출납검사서 점검",
    "detail": "",
    "category": "세입",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-05-07-01",
+   "date": "2027-05-07",
+   "weekly": false,
+   "title": "보험 등 세외계좌 입금 확인",
+   "detail": "",
+   "category": "세입",
+   "source": "default"
+  },
+  {
+   "id": "w-2027-05-09-01",
+   "date": "2027-05-09",
+   "weekly": true,
+   "title": "나이스 급여 마감(기여금 소득월액 변경, 연말정산 환급 완료 시 보고)",
+   "detail": "",
+   "category": "급여",
    "source": "default"
   },
   {
    "id": "d-2027-05-10-01",
    "date": "2027-05-10",
    "weekly": false,
-   "title": "4월 원천세 신고 및 납부",
+   "title": "4월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-05-10-r2-143",
+   "id": "d-2027-05-10-02",
    "date": "2027-05-10",
    "weekly": false,
-   "title": "4월 4대 보험 신고 및 납부(자동이체)",
+   "title": "4월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-05-10-r2-144",
+   "id": "d-2027-05-10-03",
    "date": "2027-05-10",
    "weekly": false,
    "title": "나이스 급여 마감(10일, NEIS기여금 반영)",
@@ -2416,37 +2551,28 @@
    "source": "default"
   },
   {
-   "id": "d-2027-05-10-r2-145",
-   "date": "2027-05-10",
-   "weekly": false,
-   "title": "연말정산 환급 완료 시 보고",
-   "detail": "",
-   "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-05-12-r2-146",
+   "id": "d-2027-05-12-01",
    "date": "2027-05-12",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-05-12-02",
    "date": "2027-05-12",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-05-14-r2-147",
+   "id": "d-2027-05-14-01",
    "date": "2027-05-14",
    "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2455,7 +2581,34 @@
    "id": "d-2027-05-14-02",
    "date": "2027-05-14",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "대체인건비 등 신청 확인",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-05-17-04",
+   "date": "2027-05-17",
+   "weekly": false,
+   "title": "학운위 운영('26)·구성('27) 현황 제출 확인",
+   "detail": "",
+   "category": "학운위",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-05-17-02",
+   "date": "2027-05-17",
+   "weekly": false,
+   "title": "17일 학교회계 급여 지급 확인",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-05-17-03",
+   "date": "2027-05-17",
+   "weekly": false,
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2466,52 +2619,34 @@
    "weekly": false,
    "title": "2026년 학교운영위원회 주요 운영현황 및 2027년 학교운영위원회 구성 현황 자료 제출",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2027-05-17-r2-148",
-   "date": "2027-05-17",
-   "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
-   "detail": "",
-   "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-05-17-r2-149",
-   "date": "2027-05-17",
-   "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
-   "detail": "",
-   "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-05-18-r2-150",
+   "id": "d-2027-05-18-01",
    "date": "2027-05-18",
    "weekly": false,
-   "title": "2027년 하반기 6급 이하 일반직공무원 전보 인사자료 제출(공문 시행 시)",
+   "title": "'27년 하반기 6급 이하 일반직 공무원 전보자료 제출 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-05-19-r2-151",
+   "id": "d-2027-05-19-01",
    "date": "2027-05-19",
    "weekly": false,
-   "title": "2027년 기록물 생산현황(2026년 생산기록물) 제출(공문 시행 시)",
+   "title": "'26년 생산기록물 현황 제출 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-05-20-r2-152",
+   "id": "d-2027-05-20-01",
    "date": "2027-05-20",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
@@ -2524,34 +2659,52 @@
    "source": "default"
   },
   {
-   "id": "d-2027-05-20-r2-153",
+   "id": "d-2027-05-20-03",
    "date": "2027-05-20",
    "weekly": false,
-   "title": "4대 보험료 납부 고지 확인(20일)",
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-05-21-r2-154",
+   "id": "d-2027-05-20-04",
+   "date": "2027-05-20",
+   "weekly": false,
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-05-21-01",
    "date": "2027-05-21",
    "weekly": false,
-   "title": "2026학년도 결산 심의와 결과 통보(권장)->공개 점검",
-   "detail": "5.31. 심의결과 통보기한(종료후3개월 이내)",
-   "category": "관리자",
+   "title": "'26학년도 결산 심의 결과 통보(권장), 공개 검토(심의결과 통보: 5.31.까지, 종료 후 3개월 내)",
+   "detail": "",
+   "category": "예산",
    "source": "default"
   },
   {
-   "id": "d-2027-05-24-r2-155",
+   "id": "d-2027-05-21-02",
+   "date": "2027-05-21",
+   "weekly": false,
+   "title": "5.31. 심의결과 통보기한(종료후3개월 이내)",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-05-24-01",
    "date": "2027-05-24",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-05-24-r2-156",
+   "id": "d-2027-05-24-02",
    "date": "2027-05-24",
    "weekly": false,
    "title": "전년도 하반기 가족수당 및 자녀학비보조수당 지급 운영실태 점검",
@@ -2560,19 +2713,19 @@
    "source": "default"
   },
   {
-   "id": "d-2027-05-26-r2-157",
+   "id": "d-2027-05-26-01",
    "date": "2027-05-26",
    "weekly": false,
-   "title": "물품 등록 및 정리",
+   "title": "물품 등록·정리 점검",
    "detail": "",
-   "category": "시설",
+   "category": "물품",
    "source": "default"
   },
   {
-   "id": "d-2027-05-26-r2-158",
+   "id": "d-2027-05-26-02",
    "date": "2027-05-26",
    "weekly": false,
-   "title": "여름철 교육시설 안전점검 계획 알림 및 결과 제출(교육시설통합정보망)(공문 시행 시)",
+   "title": "여름철 시설 안전점검·결과 등록 확인",
    "detail": "",
    "category": "시설",
    "source": "default"
@@ -2581,31 +2734,40 @@
    "id": "d-2027-05-27-01",
    "date": "2027-05-27",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-05-27-02",
    "date": "2027-05-27",
    "weekly": false,
-   "title": "5월 중대산업재해[안전보건 도급 협의체]",
+   "title": "5월 중대산업재해[안전보건 도급협의체]",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-05-27-r2-159",
+   "id": "d-2027-05-27-03",
    "date": "2027-05-27",
    "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-05-28-r2-160",
+   "id": "d-2027-05-31-05",
+   "date": "2027-05-28",
+   "weekly": false,
+   "title": "6.1. 지방공무원 호봉승급 점검",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-05-28-01",
    "date": "2027-05-28",
    "weekly": false,
    "title": "학교발전기금 결산 보고 및 공개 점검",
@@ -2614,10 +2776,10 @@
    "source": "default"
   },
   {
-   "id": "d-2027-05-31-r2-161",
+   "id": "d-2027-05-31-01",
    "date": "2027-05-31",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 신고",
+   "title": "방과후강사 (전)월보수액 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2626,7 +2788,7 @@
    "id": "d-2027-05-31-02",
    "date": "2027-05-31",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2635,7 +2797,7 @@
    "id": "d-2027-05-31-03",
    "date": "2027-05-31",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2644,16 +2806,7 @@
    "id": "d-2027-05-31-04",
    "date": "2027-05-31",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
-   "detail": "",
-   "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-05-31-r2-162",
-   "date": "2027-05-31",
-   "weekly": false,
-   "title": "6.1.자 지방공무원 정기 호봉 승급",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2662,18 +2815,27 @@
    "id": "d-2027-06-01-01",
    "date": "2027-06-01",
    "weekly": false,
-   "title": "직책급업무수행경비 지급",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-06-01-r2-163",
+   "id": "d-2027-06-01-02",
    "date": "2027-06-01",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-06-04-02",
+   "date": "2027-06-03",
+   "weekly": false,
+   "title": "여비 지급 확인",
+   "detail": "",
+   "category": "세출",
    "source": "default"
   },
   {
@@ -2686,19 +2848,10 @@
    "source": "default"
   },
   {
-   "id": "d-2027-06-04-02",
-   "date": "2027-06-04",
-   "weekly": false,
-   "title": "여비 지급",
-   "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-06-07-r2-164",
+   "id": "d-2027-06-07-01",
    "date": "2027-06-07",
    "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
+   "title": "5월 출납검사서 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -2713,100 +2866,100 @@
    "source": "default"
   },
   {
-   "id": "d-2027-06-09-r2-165",
+   "id": "d-2027-06-09-01",
    "date": "2027-06-09",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-06-10-r2-166",
+   "id": "d-2027-06-10-01",
    "date": "2027-06-10",
    "weekly": false,
-   "title": "원천세 신고 및 납부마감(10일)",
+   "title": "5월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-06-10-r2-167",
+   "id": "d-2027-06-10-02",
    "date": "2027-06-10",
    "weekly": false,
-   "title": "4대 보험 신고 및 납부마감(10일)",
+   "title": "5월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-06-10-r2-168",
+   "id": "d-2027-06-10-03",
    "date": "2027-06-10",
    "weekly": false,
-   "title": "나이스 급여 마감(10일)",
+   "title": "나이스 급여 마감",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-06-10-r2-169",
+   "id": "d-2027-06-10-04",
    "date": "2027-06-10",
    "weekly": false,
-   "title": "공무원 급여 시 상반기연가보상비 5일분 지급(희망자에한함)",
+   "title": "상반기 연가보상비 지급 확인(희망자만, 5일분)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-06-11-r2-170",
+   "id": "d-2027-06-11-01",
    "date": "2027-06-11",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-06-11-02",
    "date": "2027-06-11",
    "weekly": false,
-   "title": "학교회계 결산 공개 확인(학교운영위원회 심의 결과 통보 후 10일 이내 학교홈페이지 공개)",
+   "title": "학교회계 결산 공개 점검(심의결과 통보 후 10일 내·홈페이지)",
    "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-06-14-r2-171",
-   "date": "2027-06-14",
-   "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
-   "detail": "",
-   "category": "급여",
+   "category": "예산",
    "source": "default"
   },
   {
    "id": "d-2027-06-14-02",
    "date": "2027-06-14",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-06-14-01",
+   "date": "2027-06-14",
+   "weekly": false,
+   "title": "4대보험 취득·상실·변동 신고 확인",
+   "detail": "",
+   "category": "급여",
    "source": "default"
   },
   {
    "id": "d-2027-06-15-01",
    "date": "2027-06-15",
    "weekly": false,
-   "title": "대체인건비 등 신청(지방공무원,교육공무직)",
+   "title": "대체인건비 등 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-06-15-r2-172",
+   "id": "d-2027-06-15-02",
    "date": "2027-06-15",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2815,97 +2968,97 @@
    "id": "d-2027-06-16-01",
    "date": "2027-06-16",
    "weekly": false,
-   "title": "상반기 석면건축물 조사 및 기록 관리 (석면건축물위해성평가)",
+   "title": "상반기 석면 위해성평가·기록 점검",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-06-17-r2-173",
+   "id": "d-2027-06-17-01",
    "date": "2027-06-17",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-06-18-r2-174",
+   "id": "d-2027-06-18-01",
    "date": "2027-06-18",
    "weekly": false,
    "title": "6급 이하 일반직공무원 상반기 부서장 평가(공문 시행 시)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-06-21-r2-175",
+   "id": "d-2027-06-21-01",
    "date": "2027-06-21",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-06-21-r2-176",
+   "id": "d-2027-06-21-02",
    "date": "2027-06-21",
    "weekly": false,
-   "title": "4대 보험 납부 고지 확인",
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-06-25-01",
+   "date": "2027-06-21",
+   "weekly": false,
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
    "source": "default"
   },
   {
    "id": "d-2027-06-22-01",
    "date": "2027-06-22",
    "weekly": false,
-   "title": "교복공동구매 입찰 및 계약(학교운영위원회 심의 확인)",
+   "title": "교복 공동구매 입찰·계약 점검(학운위 심의)",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-06-23-r2-177",
+   "id": "d-2027-06-23-01",
    "date": "2027-06-23",
    "weekly": false,
-   "title": "상반기 지방공무원 근무성적평정 자료 제출(공문 시행 시)",
+   "title": "상반기 지방공무원 근무성적 평정 자료 제출 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-06-24-r2-178",
+   "id": "d-2027-06-24-02",
    "date": "2027-06-24",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "상반기 건축물 안전점검(연2회, 교육청실시)",
+   "detail": "",
+   "category": "시설",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-06-24-01",
+   "date": "2027-06-24",
+   "weekly": false,
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-06-24-r2-179",
-   "date": "2027-06-24",
-   "weekly": false,
-   "title": "상반기 건축물 안전검검(연 2회)(교육청실시)",
-   "detail": "",
-   "category": "시설",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-06-25-r2-180",
+   "id": "d-2027-06-25-02",
    "date": "2027-06-25",
    "weekly": false,
-   "title": "물품 등록 및 정리(권장)",
-   "detail": "",
-   "category": "시설",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-06-25-r2-181",
-   "date": "2027-06-25",
-   "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2914,43 +3067,43 @@
    "id": "d-2027-06-28-01",
    "date": "2027-06-28",
    "weekly": false,
-   "title": "6월 중대산업재해[안전보건 도급 협의체], 및 2분기 합동점검",
+   "title": "6월 중대산업재해[안전보건 도급협의체]· 2분기 합동점검",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
    "id": "d-2027-06-28-02",
    "date": "2027-06-28",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-06-29-01",
    "date": "2027-06-29",
    "weekly": false,
-   "title": "공무직 근속연수 재산정(7월)",
+   "title": "공무직 근속연수 점검(7월)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-06-29-r2-182",
+   "id": "d-2027-06-29-02",
    "date": "2027-06-29",
    "weekly": false,
-   "title": "7.1.자 지방공무원 정기 호봉 승급",
+   "title": "7.1. 지방공무원 호봉승급 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-06-29-r2-183",
+   "id": "d-2027-06-29-03",
    "date": "2027-06-29",
    "weekly": false,
-   "title": "학교발전기금 접수내역 학교운영위원회 보고 및 공개(1분기)",
+   "title": "발전기금 접수내역 학운위 보고 및 공개(1분기)",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -2959,7 +3112,7 @@
    "id": "d-2027-06-30-01",
    "date": "2027-06-30",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2968,7 +3121,7 @@
    "id": "d-2027-06-30-02",
    "date": "2027-06-30",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2977,16 +3130,16 @@
    "id": "d-2027-06-30-03",
    "date": "2027-06-30",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-06-30-r2-184",
+   "id": "d-2027-06-30-04",
    "date": "2027-06-30",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 신고",
+   "title": "방과후강사 (전)월보수액 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -2995,40 +3148,40 @@
    "id": "d-2027-07-01-01",
    "date": "2027-07-01",
    "weekly": false,
-   "title": "직책급업무수행경비 지급",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-07-01-r2-185",
-   "date": "2027-07-01",
-   "weekly": false,
-   "title": "인계인수 작성 점검(실장)",
-   "detail": "",
-   "category": "관리자",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-07-01-03",
    "date": "2027-07-01",
    "weekly": false,
-   "title": "행정실 업무분장 결재",
+   "title": "행정실 업무분장 점검(변경시)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-07-01-r2-186",
+   "id": "d-2027-07-01-04",
    "date": "2027-07-01",
    "weekly": false,
-   "title": "관리자 선임신고 및 담당자 교육 확인(소방,가스,석면,승강기,놀이시설,기계설비)",
+   "title": "관리자 선임신고 및 담당자 교육 확인",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-07-01-r2-187",
+   "id": "d-2027-07-01-02",
+   "date": "2027-07-01",
+   "weekly": false,
+   "title": "인계인수 작성 점검(실장)",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-07-01-05",
    "date": "2027-07-01",
    "weekly": false,
    "title": "교육시설통합시스템,시설물통합정보관리시스템 담당자 변경(인사이동 시)",
@@ -3037,39 +3190,30 @@
    "source": "default"
   },
   {
-   "id": "d-2027-07-02-r2-188",
+   "id": "d-2027-07-02-01",
    "date": "2027-07-02",
    "weekly": false,
-   "title": "7.1. 전입자·전출자 처리(근무일수,자기개발지 지급여부통보, 맞춤형복지, 4대 보험)",
+   "title": "7.1. 전출입 처리 점검(근무일수·자기개발비·맞춤형복지·4대보험)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-07-02-r2-189",
+   "id": "d-2027-07-02-02",
    "date": "2027-07-02",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-07-02-r2-190",
+   "id": "d-2027-07-02-03",
    "date": "2027-07-02",
    "weekly": false,
    "title": "2027년 상반기 지방공무원 휴직자 복무상황 신고서 제출(공문시행 시)",
    "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-07-05-r2-191",
-   "date": "2027-07-05",
-   "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
-   "detail": "",
-   "category": "세입",
+   "category": "기타",
    "source": "default"
   },
   {
@@ -3082,28 +3226,46 @@
    "source": "default"
   },
   {
-   "id": "d-2027-07-05-r2-192",
+   "id": "d-2027-07-05-01",
+   "date": "2027-07-05",
+   "weekly": false,
+   "title": "6월 출납검사서 점검",
+   "detail": "",
+   "category": "세입",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-07-05-04",
+   "date": "2027-07-05",
+   "weekly": false,
+   "title": "여비 지급 확인",
+   "detail": "",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-07-05-03",
    "date": "2027-07-05",
    "weekly": false,
    "title": "지방공무원 초과근무(2분기) 및 겸직(상반기) 실태조사 제출(공문 시행 시)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-07-07-r2-193",
+   "id": "d-2027-07-07-01",
    "date": "2027-07-07",
    "weekly": false,
-   "title": "2027년 하반기(9.1.)교육공무직원 정기전보 근무희망조사 제출(공문 시행 시)",
+   "title": "'27.9.1.자 공무직 전보희망조서 제출 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-07-08-r2-194",
+   "id": "d-2027-07-08-01",
    "date": "2027-07-08",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -3112,133 +3274,133 @@
    "id": "d-2027-07-09-01",
    "date": "2027-07-09",
    "weekly": false,
-   "title": "나이스 급여 마감(공무원 정근수당 확인 국민연금인상분 반영, 방중비근무자 근무일수 확인하여 일할계산)",
+   "title": "나이스 급여 마감(정근수당·방중일할·국민연금 기준소득월액 변경)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-07-12-r2-195",
+   "id": "d-2027-07-12-01",
    "date": "2027-07-12",
    "weekly": false,
-   "title": "6월 원천세 신고 및 납부(10일)",
+   "title": "6월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-07-12-r2-196",
+   "id": "d-2027-07-12-02",
    "date": "2027-07-12",
    "weekly": false,
-   "title": "6월 4대 보험 신고 및 납부(10일,자동이체)",
+   "title": "6월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-07-13-r2-197",
-   "date": "2027-07-13",
-   "weekly": false,
-   "title": "급식 입찰공고",
-   "detail": "",
-   "category": "지출",
    "source": "default"
   },
   {
    "id": "d-2027-07-13-02",
    "date": "2027-07-13",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-07-14-r2-198",
+   "id": "d-2027-07-13-01",
+   "date": "2027-07-13",
+   "weekly": false,
+   "title": "급식 입찰공고 점검",
+   "detail": "",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-07-14-01",
    "date": "2027-07-14",
    "weekly": false,
-   "title": "4대 보험 변동내역 신고",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-07-14-r2-199",
+   "id": "d-2027-07-14-02",
    "date": "2027-07-14",
    "weekly": false,
-   "title": "행정실 하계 휴가계획 수립(권장)",
+   "title": "행정실 하계 휴가계획 수립 점검(권장)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-07-15-r2-200",
+   "id": "d-2027-07-15-01",
    "date": "2027-07-15",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-07-15-03",
+   "id": "d-2027-07-15-02",
    "date": "2027-07-15",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "대체인건비 등 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-07-16-r2-201",
+   "id": "d-2027-07-16-01",
    "date": "2027-07-16",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-07-20-r2-202",
+   "id": "d-2027-07-20-02",
    "date": "2027-07-20",
    "weekly": false,
-   "title": "4대 보험 납부 고지 확인",
+   "title": "클린재정 점검표 결재 확인",
+   "detail": "",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-07-20-01",
+   "date": "2027-07-20",
+   "weekly": false,
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-07-20-r2-203",
+   "id": "d-2027-07-21-01",
    "date": "2027-07-20",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "물품 등록·정리 점검",
    "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-07-21-r2-204",
-   "date": "2027-07-21",
-   "weekly": false,
-   "title": "물품 등록 및 정리",
-   "detail": "",
-   "category": "시설",
+   "category": "물품",
    "source": "default"
   },
   {
    "id": "d-2027-07-22-01",
    "date": "2027-07-22",
    "weekly": false,
-   "title": "여름방학 시설 보수 수요조사(교실,특별실,화장실 등)",
+   "title": "여름방학 시설보수 수요조사(교실,특별실,화장실 등)",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-07-23-r2-205",
+   "id": "d-2027-07-23-01",
    "date": "2027-07-23",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3247,88 +3409,79 @@
    "id": "d-2027-07-26-01",
    "date": "2027-07-26",
    "weekly": false,
-   "title": "매입처별 세금계산서 합계표 홈택스 제출(1월~6월)",
+   "title": "매입 세금계산서 합계표 제출 확인(홈택스, 1~6월)",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-07-27-01",
    "date": "2027-07-27",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-07-27-r2-206",
+   "id": "d-2027-07-27-02",
    "date": "2027-07-27",
    "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-07-27-r2-207",
+   "id": "d-2027-07-27-03",
    "date": "2027-07-27",
    "weekly": false,
-   "title": "상반기 업무추진비 사용내역 점검 실시 및 자료 제출(공문 시행 시)",
+   "title": "상반기 업무추진비 점검·자료 제출 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-07-28-01",
    "date": "2027-07-28",
    "weekly": false,
-   "title": "7월 중대산업재해 [안전보건 도급 협의체]",
+   "title": "7월 중대산업재해[안전보건 도급협의체] 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-07-29-r2-208",
+   "id": "d-2027-07-29-01",
    "date": "2027-07-29",
    "weekly": false,
-   "title": "8.1.자 지방공무원 정기 호봉 승급",
+   "title": "8.1. 지방공무원 호봉승급 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-07-29-r2-209",
+   "id": "d-2027-07-29-02",
    "date": "2027-07-29",
    "weekly": false,
-   "title": "2분기 초과근무 교육",
+   "title": "2분기 초과근무 교육 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-07-29-r2-210",
+   "id": "d-2027-07-29-03",
    "date": "2027-07-29",
    "weekly": false,
-   "title": "상반기 업무추진비 사용내역 점검 실시 및 자료 제출(공문 시행 시)",
+   "title": "상반기 업무추진비 사용내역 점검 실시 및 자료 제출(공문 시행 시) / 상반기 지방공무원 초과근무 및 유연근무 운영실태 자체점검결과 제출(공문 시행 시)",
    "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-07-29-r2-211",
-   "date": "2027-07-29",
-   "weekly": false,
-   "title": "상반기 지방공무원 초과근무 및 유연근무 운영실태 자체점검결과 제출(공문 시행 시)",
-   "detail": "",
-   "category": "관리자",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-07-30-01",
    "date": "2027-07-30",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3337,7 +3490,7 @@
    "id": "d-2027-07-30-02",
    "date": "2027-07-30",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3346,16 +3499,16 @@
    "id": "d-2027-07-30-03",
    "date": "2027-07-30",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-07-30-r2-212",
+   "id": "d-2027-07-30-04",
    "date": "2027-07-30",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 신고",
+   "title": "방과후강사 (전)월보수액 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3364,36 +3517,36 @@
    "id": "d-2027-08-02-01",
    "date": "2027-08-02",
    "weekly": false,
-   "title": "직책급업무수행경비 지급",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-08-02-02",
    "date": "2027-08-02",
    "weekly": false,
-   "title": "학교회계 세출예산 예비결산(7월말 기준) 자체",
+   "title": "학교회계 세출예산 예비결산(7월말 기준)",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
-   "id": "d-2027-08-02-r2-213",
+   "id": "d-2027-08-02-03",
    "date": "2027-08-02",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2027-08-03-01",
    "date": "2027-08-03",
    "weekly": false,
-   "title": "2027.7.31. 기준 지방공무원 승진후보자 명부 순위 공개",
+   "title": "'27.7.31. 기준 지방공무원 승진후보자 명부 순위 공개 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
@@ -3409,16 +3562,16 @@
    "id": "d-2027-08-04-02",
    "date": "2027-08-04",
    "weekly": false,
-   "title": "여비 지급",
+   "title": "여비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-08-05-r2-214",
+   "id": "d-2027-08-05-01",
    "date": "2027-08-05",
    "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
+   "title": "7월 출납검사서 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -3442,10 +3595,10 @@
    "source": "default"
   },
   {
-   "id": "d-2027-08-09-r2-215",
+   "id": "d-2027-08-09-03",
    "date": "2027-08-09",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -3454,16 +3607,16 @@
    "id": "d-2027-08-10-01",
    "date": "2027-08-10",
    "weekly": false,
-   "title": "7월 원천세 신고 및 납부",
+   "title": "7월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-08-10-r2-216",
+   "id": "d-2027-08-10-02",
    "date": "2027-08-10",
    "weekly": false,
-   "title": "7월 4대 보험 신고 및 납부",
+   "title": "7월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3472,18 +3625,18 @@
    "id": "d-2027-08-10-03",
    "date": "2027-08-10",
    "weekly": false,
-   "title": "나이스 급여 마감",
+   "title": "나이스 급여 마감(정기상여금)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-08-12-r2-217",
+   "id": "d-2027-08-12-01",
    "date": "2027-08-12",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식입찰공고",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
@@ -3492,14 +3645,14 @@
    "weekly": false,
    "title": "신용카드 결제일",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-08-13-r2-218",
+   "id": "d-2027-08-13-01",
    "date": "2027-08-13",
    "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3508,25 +3661,25 @@
    "id": "d-2027-08-13-02",
    "date": "2027-08-13",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "대체인건비 등 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-08-17-r2-219",
+   "id": "d-2027-08-17-01",
    "date": "2027-08-17",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-08-17-r2-220",
+   "id": "d-2027-08-17-02",
    "date": "2027-08-17",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3541,136 +3694,145 @@
    "source": "default"
   },
   {
-   "id": "d-2027-08-19-r2-221",
+   "id": "d-2027-08-19-01",
    "date": "2027-08-19",
    "weekly": false,
    "title": "상반기 상시근로자 장애인고용현황 자료 제출(공문 시행 시)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-08-20-r2-222",
+   "id": "d-2027-08-20-01",
    "date": "2027-08-20",
    "weekly": false,
-   "title": "4대 보험 납부 고지 확인(20일)",
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-08-20-r2-223",
+   "id": "d-2027-08-20-02",
    "date": "2027-08-20",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-08-23-r2-224",
+   "id": "d-2027-08-20-03",
+   "date": "2027-08-20",
+   "weekly": false,
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-08-23-01",
    "date": "2027-08-23",
    "weekly": false,
-   "title": "상반기 교육공무직원 및 특수직군 근무성적평가 계획 수립(말일까지 평가완료)",
+   "title": "'27학년도 상반기 공무직 평가 계획 수립 점검(말일까지)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-08-24-r2-225",
+   "id": "d-2027-08-24-01",
    "date": "2027-08-24",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-08-26-r2-226",
+   "id": "d-2027-08-26-01",
    "date": "2027-08-26",
    "weekly": false,
-   "title": "물품 등록 및 정리",
+   "title": "물품 등록·정리 점검",
    "detail": "",
-   "category": "시설",
+   "category": "물품",
    "source": "default"
   },
   {
    "id": "d-2027-08-27-01",
    "date": "2027-08-27",
    "weekly": false,
-   "title": "8월 중대산업재해[안전보건 도급 협의체]",
+   "title": "8월 중대산업재해[안전보건 도급협의체]",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
    "id": "d-2027-08-27-02",
    "date": "2027-08-27",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-08-27-r2-227",
+   "id": "d-2027-08-27-03",
    "date": "2027-08-27",
    "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-08-30-03",
+   "date": "2027-08-29",
+   "weekly": true,
+   "title": "현업업무종사자 반기별 정기 교육 이수(12시간, 3월~8월까지)",
+   "detail": "",
+   "category": "시설",
    "source": "default"
   },
   {
    "id": "d-2027-08-30-01",
    "date": "2027-08-30",
    "weekly": false,
-   "title": "공무직 근속연수 재산정(9월)",
+   "title": "공무직 근속연수 점검(9월)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-08-30-r2-228",
+   "id": "d-2027-08-30-02",
    "date": "2027-08-30",
    "weekly": false,
-   "title": "9.1.자 지방공무원 정기 호봉 승급",
+   "title": "9.1. 지방공무원 호봉승급 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-08-30-r2-229",
-   "date": "2027-08-30",
-   "weekly": false,
-   "title": "현업업무종사자 반기별 정기교육 이수(12시간)",
-   "detail": "3월~8월까지",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-08-31-r2-230",
+   "id": "d-2027-08-31-01",
    "date": "2027-08-31",
    "weekly": false,
-   "title": "전보 교육공무직원 서류 이관",
+   "title": "전보 공무직 서류이관 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2027-08-31-02",
    "date": "2027-08-31",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-08-31-r2-231",
+   "id": "d-2027-08-31-03",
    "date": "2027-08-31",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 신고",
+   "title": "방과후강사 (전)월보수액 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3679,7 +3841,7 @@
    "id": "d-2027-08-31-04",
    "date": "2027-08-31",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3688,7 +3850,7 @@
    "id": "d-2027-08-31-05",
    "date": "2027-08-31",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3697,9 +3859,9 @@
    "id": "d-2027-09-01-01",
    "date": "2027-09-01",
    "weekly": false,
-   "title": "직책급업무수행경비 지급",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
@@ -3708,7 +3870,7 @@
    "weekly": false,
    "title": "인계인수서 작성(학교장 발령시)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
@@ -3717,14 +3879,14 @@
    "weekly": false,
    "title": "하반기 보안교육 실시(전 교직원 연 2회)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-09-02-r2-232",
+   "id": "d-2027-09-02-01",
    "date": "2027-09-02",
    "weekly": false,
-   "title": "9.1. 전입자·전출자 처리(근무일수 통보, 맞춤형복지, 4대 보험)",
+   "title": "9.1. 전출입 처리 점검(근무일수·맞춤형복지·4대보험)",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3733,22 +3895,22 @@
    "id": "d-2027-09-02-02",
    "date": "2027-09-02",
    "weekly": false,
-   "title": "신규교육공무직원 근속연수 산정",
+   "title": "신규 공무직 근속연수 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-09-02-r2-233",
+   "id": "d-2027-09-02-03",
    "date": "2027-09-02",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-09-02-r2-234",
+   "id": "d-2027-09-02-04",
    "date": "2027-09-02",
    "weekly": false,
    "title": "명절휴가비 나이스작업(공문 시행 시)",
@@ -3760,16 +3922,16 @@
    "id": "d-2027-09-03-01",
    "date": "2027-09-03",
    "weekly": false,
-   "title": "여비 지급",
+   "title": "여비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-09-06-r2-235",
+   "id": "d-2027-09-06-01",
    "date": "2027-09-06",
    "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
+   "title": "8월 출납검사서 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -3784,37 +3946,37 @@
    "source": "default"
   },
   {
-   "id": "d-2027-09-09-r2-236",
+   "id": "d-2027-09-09-01",
    "date": "2027-09-09",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-09-10-r2-237",
+   "id": "d-2027-09-10-01",
    "date": "2027-09-10",
    "weekly": false,
-   "title": "8월 원천세 신고 및 납부(10일)",
+   "title": "8월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-09-10-r2-238",
+   "id": "d-2027-09-10-02",
    "date": "2027-09-10",
    "weekly": false,
-   "title": "8월 4대 보험 신고 및 납부(10일,자동이체)",
+   "title": "8월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-09-10-r2-239",
+   "id": "d-2027-09-10-03",
    "date": "2027-09-10",
    "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3823,25 +3985,25 @@
    "id": "d-2027-09-10-04",
    "date": "2027-09-10",
    "weekly": false,
-   "title": "나이스 급여 마감",
+   "title": "나이스 급여 마감(명절휴가비)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-09-13-r2-240",
+   "id": "d-2027-09-13-01",
    "date": "2027-09-13",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-09-13-02",
    "date": "2027-09-13",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "대체인건비 등 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -3850,45 +4012,54 @@
    "id": "d-2027-09-13-03",
    "date": "2027-09-13",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-09-17-r2-241",
+   "id": "d-2027-09-17-01",
    "date": "2027-09-17",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-09-17-r2-242",
+   "id": "d-2027-09-17-02",
    "date": "2027-09-17",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-09-20-r2-243",
+   "id": "d-2027-09-20-01",
    "date": "2027-09-20",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-09-20-r2-244",
+   "id": "d-2027-09-20-02",
    "date": "2027-09-20",
    "weekly": false,
-   "title": "4대 보험 납부 고지 확인",
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-09-22-01",
+   "date": "2027-09-20",
+   "weekly": false,
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
    "source": "default"
   },
   {
@@ -3901,100 +4072,91 @@
    "source": "default"
   },
   {
-   "id": "d-2027-09-22-r2-245",
-   "date": "2027-09-22",
-   "weekly": false,
-   "title": "물품 등록 및 정리(권장)",
-   "detail": "",
-   "category": "시설",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-09-23-r2-246",
+   "id": "d-2027-09-23-01",
    "date": "2027-09-23",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-09-24-r2-247",
+   "id": "d-2027-09-24-01",
    "date": "2027-09-24",
    "weekly": false,
-   "title": "하반기 물품 공동구매 대상 파악을 위한 수요조사 제출(공문 시행 시)",
+   "title": "'27년 하반기 물품 공동구매 수요조사 제출 확인",
    "detail": "",
-   "category": "지출",
+   "category": "물품",
    "source": "default"
   },
   {
-   "id": "d-2027-09-27-r2-248",
+   "id": "w-2027-09-26-01",
+   "date": "2027-09-26",
+   "weekly": true,
+   "title": "정기 위험성평가 점검(연 1회·전년도 실시일 확인)",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "w-2027-09-26-02",
+   "date": "2027-09-26",
+   "weekly": true,
+   "title": "근골격계 유해요인조사 점검(3년마다 1회)",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-09-27-01",
    "date": "2027-09-27",
    "weekly": false,
-   "title": "10.1.자 지방공무원 정기 호봉 승급",
+   "title": "10.1. 지방공무원 호봉승급 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-09-27-r2-249",
+   "id": "d-2027-09-27-02",
    "date": "2027-09-27",
    "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-09-27-r2-250",
-   "date": "2027-09-27",
-   "weekly": false,
-   "title": "(정기)위험성평가 매년 1회 실시 점검(전년도 일시 확인)",
-   "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-09-27-r2-251",
-   "date": "2027-09-27",
-   "weekly": false,
-   "title": "근골격계부담작업 유해요인조사 점검 (3년마다 1회 실시)",
-   "detail": "",
-   "category": "관리자",
    "source": "default"
   },
   {
    "id": "d-2027-09-28-01",
    "date": "2027-09-28",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-09-28-02",
    "date": "2027-09-28",
    "weekly": false,
-   "title": "9월 중대산업재해[안전보건 도급 협의체], 및 3분기 합동점검",
+   "title": "9월 중대산업재해[안전보건 도급협의체] 및 3분기 합동점검",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
    "id": "d-2027-09-29-01",
    "date": "2027-09-29",
    "weekly": false,
-   "title": "건강보험공단 보수총액신고와 국세청 연말정산 신고내역이 상이하여 건강보험료 과오납 청구 가능성 존재 확인",
+   "title": "건강보험 보수총액·연말정산 신고내역 차이 과오납 청구 가능",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-09-29-r2-252",
+   "id": "d-2027-09-29-02",
    "date": "2027-09-29",
    "weekly": false,
-   "title": "학교발전기금 접수내역 학교운영위원회 보고 및 공개(2분기)",
+   "title": "발전기금 접수내역 학운위 보고 및 공개(2분기)",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -4003,16 +4165,16 @@
    "id": "d-2027-09-30-01",
    "date": "2027-09-30",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-09-30-r2-253",
+   "id": "d-2027-09-30-02",
    "date": "2027-09-30",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 신고",
+   "title": "방과후강사 (전)월보수액 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4021,7 +4183,7 @@
    "id": "d-2027-09-30-03",
    "date": "2027-09-30",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4030,7 +4192,7 @@
    "id": "d-2027-09-30-04",
    "date": "2027-09-30",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4039,25 +4201,25 @@
    "id": "d-2027-10-01-01",
    "date": "2027-10-01",
    "weekly": false,
-   "title": "직책급업무수행경비 지급",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-10-01-r2-254",
+   "id": "d-2027-10-01-02",
    "date": "2027-10-01",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-10-05-r2-255",
+   "id": "d-2027-10-05-01",
    "date": "2027-10-05",
    "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
+   "title": "9월 출납검사서 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -4075,25 +4237,25 @@
    "id": "d-2027-10-05-03",
    "date": "2027-10-05",
    "weekly": false,
-   "title": "여비 지급",
+   "title": "여비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-10-06-r2-256",
+   "id": "d-2027-10-06-01",
    "date": "2027-10-06",
    "weekly": false,
    "title": "2027년 3분기 지방공무원 휴직자 복무상황 보고(공문 시행 시)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-10-07-r2-257",
+   "id": "d-2027-10-07-01",
    "date": "2027-10-07",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -4102,7 +4264,7 @@
    "id": "d-2027-10-08-01",
    "date": "2027-10-08",
    "weekly": false,
-   "title": "나이스 급여 마감(10일)",
+   "title": "나이스 급여 마감",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4111,70 +4273,70 @@
    "id": "d-2027-10-12-01",
    "date": "2027-10-12",
    "weekly": false,
-   "title": "원천세 신고 및 납부(10일)",
+   "title": "9월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-10-12-r2-258",
+   "id": "d-2027-10-12-02",
    "date": "2027-10-12",
    "weekly": false,
-   "title": "4대 보험 신고 및 납부마감(10일,자동이체)",
+   "title": "9월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-10-12-r2-259",
+   "id": "d-2027-10-12-03",
    "date": "2027-10-12",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-10-12-04",
    "date": "2027-10-12",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-10-13-r2-260",
+   "id": "d-2027-10-13-01",
    "date": "2027-10-13",
    "weekly": false,
-   "title": "2027년 기록물평가심의회 결과 및 폐기 확정 기록물 정리 알림(공문 시행 시)",
+   "title": "'27년 기록물평가 결과·폐기 대상 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-10-14-r2-261",
+   "id": "d-2027-10-14-01",
    "date": "2027-10-14",
    "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-10-15-r2-262",
+   "id": "d-2027-10-15-01",
    "date": "2027-10-15",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-10-15-r2-263",
+   "id": "d-2027-10-15-02",
    "date": "2027-10-15",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4183,7 +4345,7 @@
    "id": "d-2027-10-15-03",
    "date": "2027-10-15",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "대체인건비 등 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4192,25 +4354,25 @@
    "id": "d-2027-10-18-01",
    "date": "2027-10-18",
    "weekly": false,
-   "title": "난방기 청소 및 시운전(점검)",
+   "title": "난방기 청소 및 시운전",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-10-19-r2-264",
+   "id": "d-2027-10-19-01",
    "date": "2027-10-19",
    "weekly": false,
-   "title": "학교 불법촬영 점검(연 2회)",
+   "title": "학교 불법촬영 점검(연2회)",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-10-20-r2-265",
+   "id": "d-2027-10-20-01",
    "date": "2027-10-20",
    "weekly": false,
-   "title": "4대 보험 납부 고지 확인",
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4219,9 +4381,9 @@
    "id": "d-2027-10-20-02",
    "date": "2027-10-20",
    "weekly": false,
-   "title": "3분기 초과근무 교육 연수",
+   "title": "3분기 초과근무 교육 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
@@ -4234,28 +4396,46 @@
    "source": "default"
   },
   {
-   "id": "d-2027-10-20-r2-266",
+   "id": "d-2027-10-20-04",
    "date": "2027-10-20",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-10-22-r2-267",
+   "id": "d-2027-10-20-05",
+   "date": "2027-10-20",
+   "weekly": false,
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-10-22-01",
    "date": "2027-10-22",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-10-25-r2-268",
+   "id": "w-2027-10-24-01",
+   "date": "2027-10-24",
+   "weekly": true,
+   "title": "고용보험 보수총액·연말정산 신고내역 차이 과오납 청구 가능",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-10-25-01",
    "date": "2027-10-25",
    "weekly": false,
-   "title": "2027년도 공유재산 실태조사 확인(공문 시행 시)",
+   "title": "'27년도 공유재산 실태조사",
    "detail": "",
    "category": "시설",
    "source": "default"
@@ -4264,34 +4444,34 @@
    "id": "d-2027-10-27-01",
    "date": "2027-10-27",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-10-27-02",
    "date": "2027-10-27",
    "weekly": false,
-   "title": "10월 중대산업재해 [안전보건 도급 협의체]",
+   "title": "10월 중대산업재해[안전보건 도급협의체]",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-10-27-r2-269",
+   "id": "d-2027-10-27-03",
    "date": "2027-10-27",
    "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-10-27-r2-270",
+   "id": "d-2027-10-27-04",
    "date": "2027-10-27",
    "weekly": false,
-   "title": "11.1.자 지방공무원 정기 호봉 승급",
+   "title": "11.1. 지방공무원 호봉승급 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4300,13 +4480,13 @@
    "id": "d-2027-10-28-01",
    "date": "2027-10-28",
    "weekly": false,
-   "title": "공무직 근속연수 재산정(11월)",
+   "title": "공무직 근속연수 점검(11월)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-10-28-r2-271",
+   "id": "d-2027-10-28-02",
    "date": "2027-10-28",
    "weekly": false,
    "title": "근로복지공단 보수총액신고와 국세청 연말정산 신고내역이 상이하여 고용보험료 과오납 청구 가능성 존재 확인",
@@ -4318,7 +4498,7 @@
    "id": "d-2027-10-29-01",
    "date": "2027-10-29",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4327,7 +4507,7 @@
    "id": "d-2027-10-29-02",
    "date": "2027-10-29",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4336,16 +4516,16 @@
    "id": "d-2027-10-29-03",
    "date": "2027-10-29",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-10-29-r2-272",
+   "id": "d-2027-10-29-04",
    "date": "2027-10-29",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 신고",
+   "title": "방과후강사 (전)월보수액 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4354,27 +4534,36 @@
    "id": "d-2027-11-01-01",
    "date": "2027-11-01",
    "weekly": false,
-   "title": "추경예산편성(부서별 집행잔액 반납 및 신규예산 확인)",
+   "title": "추경 편성 점검(잔액 반납·신규 예산)",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
    "id": "d-2027-11-02-01",
-   "date": "2027-11-02",
+   "date": "2027-11-01",
    "weekly": false,
-   "title": "직책급업무수행경비 지급",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-11-02-r2-273",
+   "id": "d-2027-11-02-02",
    "date": "2027-11-02",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-11-04-02",
+   "date": "2027-11-03",
+   "weekly": false,
+   "title": "여비 지급 확인",
+   "detail": "",
+   "category": "세출",
    "source": "default"
   },
   {
@@ -4387,28 +4576,19 @@
    "source": "default"
   },
   {
-   "id": "d-2027-11-04-02",
-   "date": "2027-11-04",
-   "weekly": false,
-   "title": "여비 지급",
-   "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-11-05-r2-274",
+   "id": "d-2027-11-05-01",
    "date": "2027-11-05",
    "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
+   "title": "10월 출납검사서 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-11-09-r2-275",
+   "id": "d-2027-11-09-01",
    "date": "2027-11-09",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -4417,16 +4597,16 @@
    "id": "d-2027-11-10-01",
    "date": "2027-11-10",
    "weekly": false,
-   "title": "원천세 신고 및 납부",
+   "title": "10월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-11-10-r2-276",
+   "id": "d-2027-11-10-02",
    "date": "2027-11-10",
    "weekly": false,
-   "title": "4대 보험 신고 및 납부",
+   "title": "10월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4441,37 +4621,37 @@
    "source": "default"
   },
   {
-   "id": "d-2027-11-11-r2-277",
+   "id": "d-2027-11-11-01",
    "date": "2027-11-11",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-11-11-r2-278",
+   "id": "d-2027-11-11-02",
    "date": "2027-11-11",
    "weekly": false,
-   "title": "2027년 상반기 6급 이하 일반직공무원 전보 관련 인사자료 제출",
+   "title": "'28년 상반기 6급 이하 일반직 공무원 전보자료 제출 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2027-11-12-01",
    "date": "2027-11-12",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-11-12-r2-279",
+   "id": "d-2027-11-12-02",
    "date": "2027-11-12",
    "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4480,16 +4660,16 @@
    "id": "d-2027-11-15-01",
    "date": "2027-11-15",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "대체인건비 등 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-11-15-r2-280",
+   "id": "d-2027-11-15-02",
    "date": "2027-11-15",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4498,16 +4678,16 @@
    "id": "d-2027-11-16-01",
    "date": "2027-11-16",
    "weekly": false,
-   "title": "교육시설공제 정기가입[한국교육시설안전원 공제정보망]",
+   "title": "교육시설공제 가입 확인[한국교육시설안전원 공제정보망]",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-11-17-r2-281",
+   "id": "d-2027-11-17-01",
    "date": "2027-11-17",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4516,34 +4696,43 @@
    "id": "d-2027-11-18-01",
    "date": "2027-11-18",
    "weekly": false,
-   "title": "겨울철 교육시설 안전점검 결과 제출(교육시설통합정보시스템 입력)",
+   "title": "겨울철 교육시설 안전점검 결과 제출 확인",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-11-22-r2-282",
+   "id": "d-2027-11-22-01",
    "date": "2027-11-22",
    "weekly": false,
-   "title": "4대 보험 납부 고지 확인(20일)",
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-11-22-r2-283",
+   "id": "d-2027-11-22-02",
    "date": "2027-11-22",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-11-24-r2-284",
+   "id": "d-2027-11-26-01",
+   "date": "2027-11-22",
+   "weekly": false,
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-11-24-01",
    "date": "2027-11-24",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4558,64 +4747,55 @@
    "source": "default"
   },
   {
-   "id": "d-2027-11-26-r2-285",
+   "id": "d-2027-11-26-02",
    "date": "2027-11-26",
    "weekly": false,
-   "title": "물품 등록 및 정리",
+   "title": "11월 중대산업재해[안전보건 도급협의체]",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-11-26-02",
+   "id": "d-2027-11-26-03",
    "date": "2027-11-26",
    "weekly": false,
-   "title": "11월 중대산업재해[안전보건 도급 협의체]",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
-   "category": "관리자",
+   "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-11-26-r2-286",
-   "date": "2027-11-26",
-   "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "id": "w-2027-11-28-01",
+   "date": "2027-11-28",
+   "weekly": true,
+   "title": "12. 31. 기준 성과지표 학교회계 효율적 집행(교육운영비, 학습준비물,학생복지비) 집행률 점검",
    "detail": "",
-   "category": "급여",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-11-29-01",
    "date": "2027-11-29",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-11-29-r2-287",
+   "id": "d-2027-11-29-02",
    "date": "2027-11-29",
    "weekly": false,
-   "title": "12.1.자 지방공무원 정기 호봉 승급",
+   "title": "12.1. 지방공무원 호봉승급 점검",
    "detail": "",
    "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-11-29-r2-288",
-   "date": "2027-11-29",
-   "weekly": false,
-   "title": "성과지표 학교회계 효율적 집행 점검(교육운영비,학습준비물,학생복지비)(권장)",
-   "detail": "",
-   "category": "지출",
    "source": "default"
   },
   {
    "id": "d-2027-11-30-01",
    "date": "2027-11-30",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4624,7 +4804,7 @@
    "id": "d-2027-11-30-02",
    "date": "2027-11-30",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4633,16 +4813,16 @@
    "id": "d-2027-11-30-03",
    "date": "2027-11-30",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-11-30-r2-289",
+   "id": "d-2027-11-30-04",
    "date": "2027-11-30",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 신고",
+   "title": "방과후강사 (전)월보수액 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4651,34 +4831,34 @@
    "id": "d-2027-12-01-01",
    "date": "2027-12-01",
    "weekly": false,
-   "title": "직책급업무수행경비 지급",
+   "title": "직책급업무수행경비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-12-02-r2-290",
+   "id": "d-2027-12-02-01",
    "date": "2027-12-02",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2027-12-03-01",
    "date": "2027-12-03",
    "weekly": false,
-   "title": "여비 지급",
+   "title": "여비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-12-06-r2-291",
+   "id": "d-2027-12-06-01",
    "date": "2027-12-06",
    "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
+   "title": "11월 출납검사서 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -4696,9 +4876,9 @@
    "id": "d-2027-12-07-01",
    "date": "2027-12-07",
    "weekly": false,
-   "title": "학교회계 세출예산 예비결산(11월말 기준) 제출",
+   "title": "학교회계 예비결산(11월말 기준) 제출 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
@@ -4707,50 +4887,59 @@
    "weekly": false,
    "title": "예산편성 교직원 교육",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
-   "id": "d-2027-12-09-r2-292",
+   "id": "d-2027-12-09-03",
+   "date": "2027-12-08",
+   "weekly": false,
+   "title": "'28학년도 본예산 부서별 요구서 취합 점검",
+   "detail": "",
+   "category": "예산",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-12-09-01",
    "date": "2027-12-09",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2027-12-09-r2-293",
+   "id": "d-2027-12-09-02",
    "date": "2027-12-09",
    "weekly": false,
-   "title": "안전·유지관리 기준 준수 점검(공문 시행 시)(시설통합정보시스템 입력)",
+   "title": "안전·유지관리 기준 준수 점검",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-12-09-r2-294",
+   "id": "d-2027-12-10-04",
    "date": "2027-12-09",
    "weekly": false,
-   "title": "내년도 본예산 부서별 예산요구서 취합",
+   "title": "'28년도 예산안 편성 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
-   "id": "d-2027-12-10-r2-295",
+   "id": "d-2027-12-10-01",
    "date": "2027-12-10",
    "weekly": false,
-   "title": "나이스 급여 마감(시간외 정액분 선지급방중 비근무 대상자 급여 일할계산)",
+   "title": "나이스 급여 마감(시간외정액분 선지급, 방중일할)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-12-10-r2-296",
+   "id": "d-2027-12-10-02",
    "date": "2027-12-10",
    "weekly": false,
-   "title": "11월 4대 보험 신고 및 납부",
+   "title": "11월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4759,18 +4948,9 @@
    "id": "d-2027-12-10-03",
    "date": "2027-12-10",
    "weekly": false,
-   "title": "11월 원천세 신고 및 납부",
+   "title": "11월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-12-10-r2-297",
-   "date": "2027-12-10",
-   "weekly": false,
-   "title": "내년도 예산(안) 편성 작업",
-   "detail": "",
-   "category": "관리자",
    "source": "default"
   },
   {
@@ -4786,7 +4966,7 @@
    "id": "d-2027-12-13-02",
    "date": "2027-12-13",
    "weekly": false,
-   "title": "소방계획서 수립(~말일까지)",
+   "title": "소방계획서 수립 점검(말일까지)",
    "detail": "",
    "category": "시설",
    "source": "default"
@@ -4795,79 +4975,79 @@
    "id": "d-2027-12-13-03",
    "date": "2027-12-13",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-12-13-r2-298",
+   "id": "d-2027-12-13-04",
    "date": "2027-12-13",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-12-14-r2-299",
+   "id": "d-2027-12-14-01",
    "date": "2027-12-14",
    "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-12-14-r2-300",
+   "id": "d-2027-12-14-02",
    "date": "2027-12-14",
    "weekly": false,
-   "title": "2027년 교육시설 실행계획 제출(교육시설통합정보시스템 입력)(공문 시행 시)",
+   "title": "'28년 교육시설 실행계획 제출 확인",
    "detail": "",
    "category": "시설",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-12-15-01",
+   "date": "2027-12-15",
+   "weekly": false,
+   "title": "대체인건비 등 신청 확인",
+   "detail": "",
+   "category": "급여",
    "source": "default"
   },
   {
    "id": "d-2027-12-15-02",
    "date": "2027-12-15",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-12-15-r2-301",
-   "date": "2027-12-15",
+   "id": "d-2027-12-16-01",
+   "date": "2027-12-16",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "하반기 지방공무원 근무성적평정 자료 제출 확인",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2027-12-16-r2-302",
+   "id": "d-2027-12-16-02",
    "date": "2027-12-16",
    "weekly": false,
-   "title": "하반기 지방공무원 근무성적평정 자료 제출(공문 시행 시)",
-   "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-12-16-r2-303",
-   "date": "2027-12-16",
-   "weekly": false,
-   "title": "하반기 석면건축물 조사 및 기록 관리 (석면건축물위해성평가)(공문 시행 시)",
+   "title": "하반기 석면 위해성평가·기록 점검",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-12-17-r2-304",
+   "id": "d-2027-12-17-01",
    "date": "2027-12-17",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4876,43 +5056,52 @@
    "id": "d-2027-12-17-02",
    "date": "2027-12-17",
    "weekly": false,
-   "title": "맞춤형복지 청구마감(예정)",
+   "title": "맞춤형복지 청구마감 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-12-20-r2-305",
+   "id": "d-2027-12-20-01",
    "date": "2027-12-20",
    "weekly": false,
-   "title": "동파 및 전기화재 대비 점검(급수관,아리수 퇴수,열선)",
+   "title": "동파 및 전기화재 대비 점검(급수관, 아리수 퇴수, 열선)",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-12-20-r2-306",
+   "id": "d-2027-12-20-02",
    "date": "2027-12-20",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-12-20-r2-307",
+   "id": "d-2027-12-20-03",
    "date": "2027-12-20",
    "weekly": false,
-   "title": "4대 보험 납부 고지 확인",
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-12-20-04",
+   "date": "2027-12-20",
+   "weekly": false,
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
    "source": "default"
   },
   {
    "id": "d-2027-12-22-01",
    "date": "2027-12-22",
    "weekly": false,
-   "title": "교육시설의 안전 및 유지관리 실행 계획 수립(교육시설통합정보망 탑재)",
+   "title": "교육시설 안전·유지관리계획 수립·등록 점검",
    "detail": "",
    "category": "시설",
    "source": "default"
@@ -4921,25 +5110,25 @@
    "id": "d-2027-12-23-01",
    "date": "2027-12-23",
    "weekly": false,
-   "title": "교육비 세액공제 제출(12월말)",
+   "title": "교육비 세액공제 제출 확인(12월말)",
+   "detail": "",
+   "category": "세입",
+   "source": "default"
+  },
+  {
+   "id": "d-2027-12-24-01",
+   "date": "2027-12-24",
+   "weekly": false,
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-12-24-r2-308",
+   "id": "d-2027-12-24-02",
    "date": "2027-12-24",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
-   "detail": "",
-   "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2027-12-24-r2-309",
-   "date": "2027-12-24",
-   "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -4948,34 +5137,34 @@
    "id": "d-2027-12-28-01",
    "date": "2027-12-28",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2027-12-28-02",
    "date": "2027-12-28",
    "weekly": false,
-   "title": "12월 중대산업재해[안전보건 도급 협의체], 및 4분기 합동점검",
+   "title": "12월 중대산업재해[안전보건 도급협의체] 및 4분기 합동점검",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2027-12-29-02",
+   "id": "d-2027-12-29-01",
    "date": "2027-12-29",
    "weekly": false,
    "title": "학교회계 세출예산 집행률 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2027-12-30-r2-310",
+   "id": "d-2027-12-30-01",
    "date": "2027-12-30",
    "weekly": false,
-   "title": "학교발전기금 접수내역 학교운영위원회 보고 및 공개(3분기)",
+   "title": "발전기금 접수내역 학운위 보고 및 공개(3분기)",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -4984,16 +5173,16 @@
    "id": "d-2027-12-30-02",
    "date": "2027-12-30",
    "weekly": false,
-   "title": "공무직 근속연수 재산정(1월)",
+   "title": "공무직 근속연수 점검(1월)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-12-30-r2-311",
+   "id": "d-2027-12-30-03",
    "date": "2027-12-30",
    "weekly": false,
-   "title": "1.1.자 지방공무원 정기 호봉 승급",
+   "title": "1.1. 지방공무원 호봉승급 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -5002,7 +5191,7 @@
    "id": "d-2027-12-31-01",
    "date": "2027-12-31",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -5011,7 +5200,7 @@
    "id": "d-2027-12-31-02",
    "date": "2027-12-31",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -5020,18 +5209,63 @@
    "id": "d-2027-12-31-03",
    "date": "2027-12-31",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2027-12-31-r2-312",
+   "id": "d-2027-12-31-04",
    "date": "2027-12-31",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 신고",
+   "title": "방과후강사 (전)월보수액 신고 확인",
    "detail": "",
    "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-03-08",
+   "date": "2028-01-02",
+   "weekly": true,
+   "title": "관리자 선임·교육 점검(소방·가스·석면·승강기·놀이시설·기계설비)",
+   "detail": "",
+   "category": "시설",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-03-06",
+   "date": "2028-01-03",
+   "weekly": false,
+   "title": "직책급업무수행경비 지급 확인",
+   "detail": "",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-03-03",
+   "date": "2028-01-03",
+   "weekly": false,
+   "title": "행정실 업무분장 점검",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-03-04",
+   "date": "2028-01-03",
+   "weekly": false,
+   "title": "시설용역 만료 점검(1개월 전 통보)",
+   "detail": "",
+   "category": "시설",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-03-05",
+   "date": "2028-01-03",
+   "weekly": false,
+   "title": "여비 지급 확인",
+   "detail": "",
+   "category": "세출",
    "source": "default"
   },
   {
@@ -5040,11 +5274,11 @@
    "weekly": false,
    "title": "인계인수서 작성(실장)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2028-01-03-r2-313",
+   "id": "d-2028-01-03-02",
    "date": "2028-01-03",
    "weekly": false,
    "title": "출납원 인감변경 신고",
@@ -5053,61 +5287,16 @@
    "source": "default"
   },
   {
-   "id": "d-2028-01-03-02",
-   "date": "2028-01-03",
-   "weekly": false,
-   "title": "행정실 업무분장 결재",
-   "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-01-03-r2-314",
-   "date": "2028-01-03",
-   "weekly": false,
-   "title": "시설 관리 각종 용역 검토(1개월 전 기한 만료 통보)",
-   "detail": "",
-   "category": "시설",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-01-03-04",
-   "date": "2028-01-03",
-   "weekly": false,
-   "title": "여비 지급",
-   "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-01-03-r2-315",
-   "date": "2028-01-03",
-   "weekly": false,
-   "title": "직책급업무수행경비 지급",
-   "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-01-03-r2-316",
+   "id": "d-2028-01-03-07",
    "date": "2028-01-03",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2028-01-03-r2-317",
-   "date": "2028-01-03",
-   "weekly": false,
-   "title": "관리자 선임신고 및 담당자 교육 확인(소방,가스,석면,승강기,놀이시설,기계설비)",
-   "detail": "",
-   "category": "시설",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-01-03-r2-318",
+   "id": "d-2028-01-03-09",
    "date": "2028-01-03",
    "weekly": false,
    "title": "어린이놀이시설 보험 행안부시스템에 등록(한국교육시설안전원 배상책임공제 가입증서 확인)",
@@ -5125,25 +5314,34 @@
    "source": "default"
   },
   {
-   "id": "d-2028-01-04-r2-319",
+   "id": "d-2028-01-04-02",
    "date": "2028-01-04",
    "weekly": false,
-   "title": "학교운영위원회 연간 운영계획안 수립",
+   "title": "학운위 연간운영계획 수립 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2028-01-04-r2-320",
+   "id": "d-2028-01-04-03",
    "date": "2028-01-04",
    "weekly": false,
-   "title": "1.1. 전입자·전출자 처리(근무일수 통보, 맞춤형복지, 4대 보험)",
+   "title": "1.1. 전출입 처리 점검(근무일수·맞춤형복지·4대보험)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-05-r2-321",
+   "id": "d-2028-01-05-04",
+   "date": "2028-01-05",
+   "weekly": false,
+   "title": "'27. 12월 연가보상비·시간외수당 정산 및 연가저축 점검",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-05-01",
    "date": "2028-01-05",
    "weekly": false,
    "title": "겨울방학 중 시설 보수",
@@ -5155,7 +5353,7 @@
    "id": "d-2028-01-05-02",
    "date": "2028-01-05",
    "weekly": false,
-   "title": "공유재산 증감 및 현재액 보고서 제출",
+   "title": "공유재산 증감 및 현재액 보고서 제출 확인",
    "detail": "",
    "category": "시설",
    "source": "default"
@@ -5164,49 +5362,49 @@
    "id": "d-2028-01-05-03",
    "date": "2028-01-05",
    "weekly": false,
-   "title": "전월분 출납검사서",
+   "title": "12월 출납검사서 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2028-01-06-r2-322",
+   "id": "d-2028-01-06-01",
    "date": "2028-01-06",
    "weekly": false,
-   "title": "2028년 상반기(3.1.)교육공무직원 정기전보 근무희망조서 제출(공문 시행 시)",
+   "title": "'28.3.1.자 공무직 전보희망조서 제출 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2028-01-06-r2-323",
+   "id": "d-2028-01-06-02",
    "date": "2028-01-06",
    "weekly": false,
-   "title": "2027년도 물품 증감 및 현재액 보고서, 2028년도 물품 수급관리계획서 제출(공문 시행 시)",
+   "title": "물품 증감·현재액('27) 및 수급계획('28) 제출 확인",
    "detail": "",
-   "category": "시설",
+   "category": "물품",
    "source": "default"
   },
   {
-   "id": "d-2028-01-06-r2-324",
+   "id": "d-2028-01-06-03",
    "date": "2028-01-06",
    "weekly": false,
    "title": "하반기 지방공무원 초과근무 및 유연근무 운영실태 자체점검결과 제출(공문 시행 시)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2028-01-07-r2-325",
+   "id": "d-2028-01-07-01",
    "date": "2028-01-07",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2028-01-07-r2-326",
+   "id": "d-2028-01-07-02",
    "date": "2028-01-07",
    "weekly": false,
    "title": "연말정산 국세청 간소화서비스 오픈 전 급여담당자 나이스 확인(대상자, 비과세,기타소득,기타공제,기관공제 기부금 등)",
@@ -5215,111 +5413,120 @@
    "source": "default"
   },
   {
-   "id": "d-2028-01-07-r2-327",
+   "id": "d-2028-01-07-03",
    "date": "2028-01-07",
    "weekly": false,
    "title": "2027년 하반기 지방공무원 휴직자 복무상황 신고서 및 근무실태 점검결과 제출(공문 시행 시)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2028-01-08-r2-328",
+   "id": "d-2028-01-08-01",
    "date": "2028-01-08",
    "weekly": false,
    "title": "연간기본운영비 전입금 통보",
    "detail": "",
-   "category": "세입",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "w-2028-01-09-01",
+   "date": "2028-01-09",
+   "weekly": true,
+   "title": "어린이 놀이시설 보험 가입·등록 점검(행안부)",
+   "detail": "",
+   "category": "시설",
    "source": "default"
   },
   {
    "id": "d-2028-01-10-01",
    "date": "2028-01-10",
    "weekly": false,
-   "title": "나이스 급여 마감",
+   "title": "나이스 급여 마감(정근수당, 정기상여금, 명절휴가비)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-10-r2-329",
+   "id": "d-2028-01-10-02",
    "date": "2028-01-10",
    "weekly": false,
-   "title": "원천세 신고 및 납부(10일)",
+   "title": "12월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-10-r2-330",
+   "id": "d-2028-01-10-03",
    "date": "2028-01-10",
    "weekly": false,
-   "title": "4대 보험 신고 및 납부(10일, 자동이체)",
+   "title": "12월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-10-r2-331",
+   "id": "d-2028-01-10-04",
    "date": "2028-01-10",
    "weekly": false,
    "title": "방과후학교 위탁학교 입찰 준비",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2028-01-11-r2-332",
+   "id": "d-2028-01-11-01",
    "date": "2028-01-11",
    "weekly": false,
-   "title": "하반기 업무추진비 사용내역 점검 실시 자료 제출",
+   "title": "하반기 업무추진비 점검·자료 제출 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2028-01-11-02",
    "date": "2028-01-11",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2028-01-12-r2-333",
+   "id": "d-2028-01-12-01",
    "date": "2028-01-12",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2028-01-13-r2-334",
+   "id": "d-2028-01-13-01",
    "date": "2028-01-13",
    "weekly": false,
-   "title": "2028학년도 예산 최종 검토(권장)",
+   "title": "'28학년도 예산안 작성(권장)",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
-   "id": "d-2028-01-13-r2-335",
+   "id": "d-2028-01-13-03",
+   "date": "2028-01-13",
+   "weekly": false,
+   "title": "'27년 장애인 고용현황·'28년 계획 제출 확인",
+   "detail": "",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-13-02",
    "date": "2028-01-13",
    "weekly": false,
    "title": "2028학년도 예산 확정 공문 시행 후 예산(안) 작성",
    "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-01-13-r2-336",
-   "date": "2028-01-13",
-   "weekly": false,
-   "title": "2027년 장애인근로자 현황 및 2028년도 고용계획 제출",
-   "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
@@ -5328,56 +5535,65 @@
    "weekly": false,
    "title": "학교회계 세출예산 집행률 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-14-02",
+   "date": "2028-01-14",
+   "weekly": false,
+   "title": "대체인건비 등 신청 확인",
+   "detail": "",
+   "category": "급여",
    "source": "default"
   },
   {
    "id": "d-2028-01-14-03",
    "date": "2028-01-14",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-14-r2-337",
-   "date": "2028-01-14",
-   "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "id": "w-2028-01-16-01",
+   "date": "2028-01-16",
+   "weekly": true,
+   "title": "학교회계 예산안 제출 확인(학운위·개시 30일 전·권장)",
    "detail": "",
-   "category": "급여",
+   "category": "예산",
    "source": "default"
   },
   {
-   "id": "d-2028-01-17-r2-338",
+   "id": "d-2028-01-17-01",
    "date": "2028-01-17",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-17-r2-339",
+   "id": "d-2028-01-17-02",
    "date": "2028-01-17",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-18-r2-340",
+   "id": "d-2028-01-18-01",
    "date": "2028-01-18",
    "weekly": false,
-   "title": "전년도 지방자치단체 교육투자 현황 자료 제출(공문 시행 시)",
+   "title": "'27년도 지자체 교육투자 현황 제출 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2028-01-18-r2-341",
+   "id": "d-2028-01-18-02",
    "date": "2028-01-18",
    "weekly": false,
    "title": "장애인·노인·임산부 등 편의시설 설치 지원 수요조사(공문 시행 시)",
@@ -5386,88 +5602,97 @@
    "source": "default"
   },
   {
-   "id": "d-2028-01-19-r2-342",
+   "id": "d-2028-01-19-01",
    "date": "2028-01-19",
    "weekly": false,
-   "title": "교직원 연말정산 공제자료 등록 권한 부여(교육청->학교)",
+   "title": "연말정산 자료등록 권한 부여 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-20-r2-343",
+   "id": "d-2028-01-20-01",
    "date": "2028-01-20",
    "weekly": false,
-   "title": "4대 보험 납부 고지 확인",
+   "title": "4대보험 납부 고지 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-20-r2-344",
+   "id": "d-2028-01-20-02",
    "date": "2028-01-20",
    "weekly": false,
-   "title": "클린재정 점검표 작성·결재(월 1회, 20일 기준)",
+   "title": "클린재정 점검표 결재 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2028-01-21-r2-345",
+   "id": "d-2028-01-20-03",
+   "date": "2028-01-20",
+   "weekly": false,
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-21-01",
    "date": "2028-01-21",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-21-r2-346",
+   "id": "d-2028-01-21-02",
    "date": "2028-01-21",
    "weekly": false,
-   "title": "4분기 초과근무 교육",
+   "title": "4분기 초과근무 교육 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2028-01-21-03",
    "date": "2028-01-21",
    "weekly": false,
-   "title": "매입처별 세금계산서 합계표 홈택스 제출(7월~12월)",
+   "title": "매입 세금계산서 합계표 제출 확인(홈택스, 7~12월)",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2028-01-24-01",
    "date": "2028-01-24",
    "weekly": false,
-   "title": "전년도 중소기업제품 구매실적 제출(공공구매종합정보망)",
+   "title": "'27년도 중소기업제품 구매실적 제출 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2028-01-24-r2-347",
+   "id": "d-2028-01-24-02",
    "date": "2028-01-24",
    "weekly": false,
-   "title": "1월 중대산업재해[안전보건 도급 협의체]",
+   "title": "1월 중대산업재해[안전보건 도급협의체]",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2028-01-25-r2-348",
+   "id": "d-2028-01-25-01",
    "date": "2028-01-25",
    "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외 계좌 지출",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-25-r2-349",
+   "id": "d-2028-01-25-02",
    "date": "2028-01-25",
    "weekly": false,
    "title": "교직원 연말정산 본인 확인·마감 점검",
@@ -5479,16 +5704,52 @@
    "id": "d-2028-01-25-03",
    "date": "2028-01-25",
    "weekly": false,
-   "title": "교직원 연말정산 공제자료 등록 권한 회수",
+   "title": "교직원 연말정산 자료등록 권한 회수 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-31-r2-350",
+   "id": "d-2028-01-31-01",
    "date": "2028-01-31",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 통보",
+   "title": "방과후강사 (전)월보수액 신고 확인",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-31-08",
+   "date": "2028-01-31",
+   "weekly": false,
+   "title": "말일 급여 지급 확인",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-31-09",
+   "date": "2028-01-31",
+   "weekly": false,
+   "title": "일용근로소득 지급명세서 제출 확인",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-31-06",
+   "date": "2028-01-31",
+   "weekly": false,
+   "title": "학교회계 세출예산 집행률 점검",
+   "detail": "",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-01-31-04",
+   "date": "2028-01-31",
+   "weekly": false,
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -5497,54 +5758,45 @@
    "id": "d-2028-01-31-02",
    "date": "2028-01-31",
    "weekly": false,
-   "title": "연말정산 나이스 최종 마감",
+   "title": "연말정산 나이스 최종 마감 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-01-31-r2-351",
+   "id": "d-2028-01-31-03",
    "date": "2028-01-31",
    "weekly": false,
-   "title": "2.1.자 지방공무원 정기 호봉 승급",
+   "title": "2.1. 지방공무원 호봉승급 점검",
    "detail": "",
    "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-01-31-r2-352",
-   "date": "2028-01-31",
-   "weekly": false,
-   "title": "전년도 하반기(7월~12월) 간이지급명세(근로소득) 제출",
-   "detail": "",
-   "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-01-31-04",
-   "date": "2028-01-31",
-   "weekly": false,
-   "title": "신용카드 결제일",
-   "detail": "",
-   "category": "지출",
    "source": "default"
   },
   {
    "id": "d-2028-01-31-05",
    "date": "2028-01-31",
    "weekly": false,
-   "title": "학교회계 세출예산 집행률 점검",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2028-01-31-r2-353",
+   "id": "d-2028-01-31-07",
    "date": "2028-01-31",
    "weekly": false,
    "title": "학교회계 예산안 제출(학교운영운영위) 회계연도 개시 30일 전",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-01-04",
+   "date": "2028-02-01",
+   "weekly": false,
+   "title": "직책급업무수행경비 지급 확인",
+   "detail": "",
+   "category": "세출",
    "source": "default"
   },
   {
@@ -5553,20 +5805,20 @@
    "weekly": false,
    "title": "학교회계 추경예산편성(집행잔액 및 이월금 파악)",
    "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
    "id": "d-2028-02-01-02",
    "date": "2028-02-01",
    "weekly": false,
-   "title": "교실 및 특별실 재배치",
+   "title": "교실 및 특별실 재배치 점검",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2028-02-01-r2-354",
+   "id": "d-2028-02-01-03",
    "date": "2028-02-01",
    "weekly": false,
    "title": "새 학기 대비 화재예방 안전점검",
@@ -5575,37 +5827,28 @@
    "source": "default"
   },
   {
-   "id": "d-2028-02-01-r2-355",
-   "date": "2028-02-01",
-   "weekly": false,
-   "title": "직책급업무수행경비 지급",
-   "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-02-02-r2-356",
+   "id": "d-2028-02-02-01",
    "date": "2028-02-02",
    "weekly": false,
-   "title": "공유재산 사용·수익허가(6개월 이상 학교운영위원회 심의)",
+   "title": "공유재산 사용수익허가(6개월 이상 사용 시 학운위 심의)",
    "detail": "",
-   "category": "시설",
+   "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2028-02-02-r2-357",
+   "id": "d-2028-02-02-02",
    "date": "2028-02-02",
    "weekly": false,
    "title": "공무직 현원 변동 보고",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
    "id": "d-2028-02-03-01",
    "date": "2028-02-03",
    "weekly": false,
-   "title": "근로소득/의료비 지급명세서 홈택스 제출",
+   "title": "근로소득/의료비 지급명세서 홈택스 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -5614,18 +5857,27 @@
    "id": "d-2028-02-03-02",
    "date": "2028-02-03",
    "weekly": false,
-   "title": "연간 용역계약 체결",
+   "title": "연간 용역계약 체결 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2028-02-03-03",
    "date": "2028-02-03",
    "weekly": false,
-   "title": "여비 지급",
+   "title": "여비 지급 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-03-04",
+   "date": "2028-02-03",
+   "weekly": false,
+   "title": "'28.1.31. 기준 지방공무원 승진후보자 명부 순위 공개 확인",
+   "detail": "",
+   "category": "기타",
    "source": "default"
   },
   {
@@ -5638,7 +5890,25 @@
    "source": "default"
   },
   {
-   "id": "d-2028-02-04-r2-358",
+   "id": "d-2028-02-04-03",
+   "date": "2028-02-04",
+   "weekly": false,
+   "title": "연말정산 분할정산 세금 파악",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-04-04",
+   "date": "2028-02-04",
+   "weekly": false,
+   "title": "학운위 규정 정비 점검",
+   "detail": "",
+   "category": "학운위",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-04-02",
    "date": "2028-02-04",
    "weekly": false,
    "title": "연말정산 근로소득 지급명세서(급여 마감 전) 홈택스 제출 :급여 마감 후 신고파일 수정 불가",
@@ -5647,37 +5917,28 @@
    "source": "default"
   },
   {
-   "id": "d-2028-02-04-r2-359",
-   "date": "2028-02-04",
-   "weekly": false,
-   "title": "연말정산 분할정산세금파악, 나이스 입력(전출예정 교원 및 교육공무직원 분할 환급 및 분할 징수 불가)",
+   "id": "w-2028-02-06-01",
+   "date": "2028-02-06",
+   "weekly": true,
+   "title": "연말정산 분할정산 점검(전출예정 교원.공무직원 분할 불가)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-02-04-03",
-   "date": "2028-02-04",
-   "weekly": false,
-   "title": "학교운영위원회 규정 정비",
-   "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-02-07-r2-360",
+   "id": "d-2028-02-07-01",
    "date": "2028-02-07",
    "weekly": false,
-   "title": "전월분 출납검사서(매월 5일 이내)",
+   "title": "1월 출납검사서 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2028-02-07-r2-361",
+   "id": "d-2028-02-07-02",
    "date": "2028-02-07",
    "weekly": false,
-   "title": "새 학기 대비 시설점검",
+   "title": "신학기 대비 시설 점검",
    "detail": "",
    "category": "시설",
    "source": "default"
@@ -5692,91 +5953,82 @@
    "source": "default"
   },
   {
-   "id": "d-2028-02-08-r2-362",
+   "id": "d-2028-02-08-02",
    "date": "2028-02-08",
    "weekly": false,
-   "title": "보험 등 세외 계좌 입금 확인",
+   "title": "보험 등 세외계좌 입금 확인",
    "detail": "",
    "category": "세입",
    "source": "default"
   },
   {
-   "id": "d-2028-02-09-r2-363",
+   "id": "d-2028-02-09-01",
    "date": "2028-02-09",
    "weekly": false,
-   "title": "학교운영위원회 개최(2.23.까지): 본예산,추경,명시이월금,발전기금 운용계획 수립 포함",
-   "detail": "",
-   "category": "세입",
+   "title": "학운위 개최(2.23.까지 권장)",
+   "detail": "본예산,추경,명시이월,발전기금 운용계획 수립 포함",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2028-02-09-r2-364",
+   "id": "d-2028-02-09-02",
    "date": "2028-02-09",
    "weekly": false,
    "title": "학교발전기금 운용계획 수립(예결산소위원회 포함) 학교운영위원회 안건 심의",
    "detail": "(학교운영위원회 심의·의결 후 1개월 이내 공개)",
-   "category": "세입",
+   "category": "학운위",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-10-01",
+   "date": "2028-02-10",
+   "weekly": false,
+   "title": "나이스 급여 마감(연말정산반영)",
+   "detail": "",
+   "category": "급여",
    "source": "default"
   },
   {
    "id": "d-2028-02-10-02",
    "date": "2028-02-10",
    "weekly": false,
-   "title": "나이스 급여 마감(연말정산 반영)",
+   "title": "1월 원천세 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-02-10-r2-365",
+   "id": "d-2028-02-10-03",
    "date": "2028-02-10",
    "weekly": false,
-   "title": "1월 원천세 신고 및 납부(10일)",
+   "title": "1월 4대보험 신고·납부 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-02-10-r2-366",
-   "date": "2028-02-10",
-   "weekly": false,
-   "title": "1월 4대 보험 신고 및 납부(10일,자동이체)",
-   "detail": "",
-   "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-02-11-r2-367",
+   "id": "d-2028-02-11-01",
    "date": "2028-02-11",
    "weekly": false,
-   "title": "급식 입찰공고",
+   "title": "급식 입찰공고 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2028-02-11-r2-368",
+   "id": "d-2028-02-11-02",
    "date": "2028-02-11",
    "weekly": false,
-   "title": "전년도 부서별 생산 기록물 정리완료(재분류∙분류∙편철)(권장)",
+   "title": "'27년도 부서별 기록물 정리 점검(권장)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2028-02-11-r2-369",
-   "date": "2028-02-11",
-   "weekly": false,
-   "title": "새 학기 대비 시설점검",
-   "detail": "",
-   "category": "시설",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-02-14-r2-370",
+   "id": "d-2028-02-14-01",
    "date": "2028-02-14",
    "weekly": false,
-   "title": "4대 보험 취득·상실·변동 신고",
+   "title": "4대보험 취득·상실·변동 신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -5785,34 +6037,34 @@
    "id": "d-2028-02-14-02",
    "date": "2028-02-14",
    "weekly": false,
-   "title": "녹색제품 구매이행계획 제출",
-   "detail": "(https://ecosq.or.kr 직접 입력)(공문 시행 시)",
-   "category": "지출",
+   "title": "녹색제품 구매이행계획 제출 확인",
+   "detail": "",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2028-02-14-03",
    "date": "2028-02-14",
    "weekly": false,
-   "title": "신용카드 결제일",
+   "title": "신용카드 결제 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2028-02-15-01",
    "date": "2028-02-15",
    "weekly": false,
-   "title": "대체인건비 등 신청",
+   "title": "대체인건비 등 신청 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-02-15-r2-371",
+   "id": "d-2028-02-15-02",
    "date": "2028-02-15",
    "weekly": false,
-   "title": "일용근로자 근로내용 확인신고(15일)",
+   "title": "일용근로자 근로내용확인신고 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -5821,16 +6073,16 @@
    "id": "d-2028-02-16-01",
    "date": "2028-02-16",
    "weekly": false,
-   "title": "전체 품의 마감(예산잔액 확인 후 불용액 최소화를 위한 정리추경 대비)(권장)",
+   "title": "품의 마감·잔액 점검(정리추경 대비·권장)",
    "detail": "",
-   "category": "관리자",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2028-02-17-r2-372",
+   "id": "d-2028-02-17-01",
    "date": "2028-02-17",
    "weekly": false,
-   "title": "17일 급여 지급(학교회계 지급대상자 지출)",
+   "title": "17일 학교회계 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -5839,72 +6091,90 @@
    "id": "d-2028-02-17-02",
    "date": "2028-02-17",
    "weekly": false,
-   "title": "해빙기 교육시설 안전점검 결과 제출(교육시설통합정보시스템 입력)",
+   "title": "해빙기 시설 안전점검 결과 제출 확인",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2028-02-18-r2-373",
+   "id": "d-2028-02-18-01",
    "date": "2028-02-18",
    "weekly": false,
-   "title": "새 학기 재배치 교실 교육시설통합정보시스템 수정 반영",
+   "title": "신학기 교실 재배치 정보 수정 확인(교육시설통합정보망)",
    "detail": "",
    "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2028-02-18-r2-374",
+   "id": "d-2028-02-18-02",
    "date": "2028-02-18",
    "weekly": false,
-   "title": "인증신제품(NEP) 구매실적 및 구매계획 제출",
+   "title": "인증신제품(NEP) 구매실적·계획 제출 확인",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2028-02-21-r2-375",
-   "date": "2028-02-21",
-   "weekly": false,
-   "title": "교육공무직원 및 특수직군 근무성적평가 계획 수립(말일까지)",
-   "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-02-21-r2-376",
-   "date": "2028-02-21",
-   "weekly": false,
-   "title": "클린재정 점검표 작성·결재 월 1회(20일 기준)",
-   "detail": "",
-   "category": "지출",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-02-21-r2-377",
-   "date": "2028-02-21",
-   "weekly": false,
-   "title": "4대 보험 납부 고지 확인",
+   "id": "d-2028-02-26-01",
+   "date": "2028-02-20",
+   "weekly": true,
+   "title": "지급명세서 기한 안내: 근로소득(연말,중도) 3.10.까지/ 사업소득 3.10.까지/ 퇴직소득 3.10.까지/ 기타소득 2월 말일까지",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-02-22-r2-378",
-   "date": "2028-02-22",
+   "id": "d-2028-02-21-01",
+   "date": "2028-02-21",
    "weekly": false,
-   "title": "물품 등록 및 정리(권장)",
+   "title": "'27학년도 하반기 공무직 평가 계획 수립 점검(말일까지)",
    "detail": "",
-   "category": "시설",
+   "category": "기타",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-21-02",
+   "date": "2028-02-21",
+   "weekly": false,
+   "title": "클린재정 점검표 결재 확인",
+   "detail": "",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-21-03",
+   "date": "2028-02-21",
+   "weekly": false,
+   "title": "4대보험 납부 고지 확인",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-22-01",
+   "date": "2028-02-21",
+   "weekly": false,
+   "title": "물품 등록·정리 점검",
+   "detail": "",
+   "category": "물품",
    "source": "default"
   },
   {
    "id": "d-2028-02-22-02",
    "date": "2028-02-22",
    "weekly": false,
-   "title": "학교운영위원회 구성 계획 수립",
+   "title": "학운위 구성 계획 수립 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-22-04",
+   "date": "2028-02-22",
+   "weekly": false,
+   "title": "학운위 활동상황 보고서 작성 및 공개",
+   "detail": "",
+   "category": "학운위",
    "source": "default"
   },
   {
@@ -5913,11 +6183,29 @@
    "weekly": false,
    "title": "물품재물조사 실시",
    "detail": "",
-   "category": "시설",
+   "category": "물품",
    "source": "default"
   },
   {
-   "id": "d-2028-02-23-r2-379",
+   "id": "d-2028-02-23-04",
+   "date": "2028-02-23",
+   "weekly": false,
+   "title": "건강보험 보수총액 통보 점검(3.1. 발령 전)",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-23-05",
+   "date": "2028-02-23",
+   "weekly": false,
+   "title": "'28학년도 예산 학운위 심의 완료(회계연도 개시 5일 전까지, 심의 완료 후 '28학년도 예산 확정)",
+   "detail": "",
+   "category": "학운위",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-23-01",
    "date": "2028-02-23",
    "weekly": false,
    "title": "3.1. 발령 전 4대 보험 보수총액신고서 제출[건강보험(3.10.까지),고용산재(3.15.까지)]",
@@ -5926,64 +6214,64 @@
    "source": "default"
   },
   {
-   "id": "d-2028-02-23-r2-380",
+   "id": "d-2028-02-23-02",
    "date": "2028-02-23",
    "weekly": false,
    "title": "2028년도 예산 심의·확정·공개(권장)",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2028-02-23-r2-381",
+   "id": "d-2028-02-23-03",
    "date": "2028-02-23",
    "weekly": false,
    "title": "개시 5일 전 심의(학교운영위원회 심의 완료)",
    "detail": "",
-   "category": "관리자",
+   "category": "학운위",
    "source": "default"
   },
   {
-   "id": "d-2028-02-24-r2-382",
+   "id": "d-2028-02-24-01",
    "date": "2028-02-24",
    "weekly": false,
-   "title": "통합급여 공무직 4대 보험 기관부담금 신청",
+   "title": "통합급여 공무직 4대보험 기관부담금 신청 확인",
    "detail": "",
    "category": "급여",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-02-24-r2-383",
-   "date": "2028-02-24",
-   "weekly": false,
-   "title": "목적사업비 반환(예산잔액 확인)",
-   "detail": "",
-   "category": "관리자",
    "source": "default"
   },
   {
    "id": "d-2028-02-24-02",
    "date": "2028-02-24",
    "weekly": false,
-   "title": "2027학년도 예산 집행 내역 점검(마감 준비)",
+   "title": "목적사업비 반환(예산잔액 확인)",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-24-03",
+   "date": "2028-02-24",
+   "weekly": false,
+   "title": "'27학년도 예산 집행 내역 점검(마감 준비)",
+   "detail": "",
+   "category": "세출",
    "source": "default"
   },
   {
    "id": "d-2028-02-25-01",
    "date": "2028-02-25",
    "weekly": false,
-   "title": "재정보증보험 갱신",
+   "title": "재정보증보험 갱신 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2028-02-25-r2-384",
+   "id": "d-2028-02-25-02",
    "date": "2028-02-25",
    "weekly": false,
-   "title": "학교발전기금,세외 출납 마감",
+   "title": "발전기금, 세외 출납마감 점검",
    "detail": "",
    "category": "세입",
    "source": "default"
@@ -5994,32 +6282,41 @@
    "weekly": false,
    "title": "학교회계 세출예산 집행률 점검",
    "detail": "",
-   "category": "지출",
+   "category": "세출",
    "source": "default"
   },
   {
-   "id": "d-2028-02-25-r2-385",
+   "id": "d-2028-02-25-04",
    "date": "2028-02-25",
    "weekly": false,
-   "title": "전보 교육공무직원 서류 이관",
+   "title": "전보 공무직 서류이관 확인",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2028-02-26-r2-386",
-   "date": "2028-02-26",
+   "id": "d-2028-02-25-05",
+   "date": "2028-02-25",
    "weekly": false,
-   "title": "지급명세서 제출 기한 안내: 근로소득(연말,중도) 3.10.까지 / 사업소득 3.10.까지 / 퇴직소득 3.10.까지 / 기타소득 2월 말일까지",
+   "title": "교육급여 졸업생 중지 처리 점검(고)",
    "detail": "",
-   "category": "급여",
+   "category": "기타",
    "source": "default"
   },
   {
-   "id": "d-2028-02-28-r2-387",
+   "id": "d-2028-02-28-04",
+   "date": "2028-02-27",
+   "weekly": true,
+   "title": "현업업무종사자 반기별 정기 교육 이수(12시간, 9월~2월까지)",
+   "detail": "",
+   "category": "시설",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-28-01",
    "date": "2028-02-28",
    "weekly": false,
-   "title": "4대 보험 기관부담금 세외 계좌 지출",
+   "title": "4대보험 기관부담금 세외계좌 지출",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -6028,61 +6325,52 @@
    "id": "d-2028-02-28-02",
    "date": "2028-02-28",
    "weekly": false,
-   "title": "공무직 근속연수 재산정(3월)",
+   "title": "공무직 근속연수 점검(3월)",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-02-28-r2-388",
+   "id": "d-2028-02-28-05",
    "date": "2028-02-28",
    "weekly": false,
-   "title": "2월 중대산업재해[안전보건 도급 협의체",
+   "title": "3.1. 지방공무원 호봉승급 점검",
    "detail": "",
-   "category": "관리자",
+   "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-02-28-r2-389",
+   "id": "d-2028-02-28-03",
    "date": "2028-02-28",
    "weekly": false,
-   "title": "현업업무종사자 반기별 정기교육 이수(12시간, 9월~2월까지)",
+   "title": "2월 중대산업재해[안전보건 도급협의체]",
    "detail": "",
-   "category": "관리자",
+   "category": "시설",
    "source": "default"
   },
   {
-   "id": "d-2028-02-29-r2-390",
+   "id": "d-2028-02-29-01",
    "date": "2028-02-29",
    "weekly": false,
-   "title": "2027학년도 예산 마감",
+   "title": "'27학년도 예산 마감 점검",
    "detail": "",
-   "category": "관리자",
-   "source": "default"
-  },
-  {
-   "id": "d-2028-02-29-02",
-   "date": "2028-02-29",
-   "weekly": false,
-   "title": "최종추경 이후 목적사업비 교부시 간주추경 처리",
-   "detail": "",
-   "category": "관리자",
+   "category": "예산",
    "source": "default"
   },
   {
    "id": "d-2028-02-29-03",
    "date": "2028-02-29",
    "weekly": false,
-   "title": "말일 급여 지급",
+   "title": "말일 급여 지급 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-02-29-04",
+   "id": "d-2028-02-29-08",
    "date": "2028-02-29",
    "weekly": false,
-   "title": "근로·사업·기타소득 간이지급명세서 제출",
+   "title": "기타소득 지급명세서 마감 점검",
    "detail": "",
    "category": "급여",
    "source": "default"
@@ -6091,27 +6379,45 @@
    "id": "d-2028-02-29-05",
    "date": "2028-02-29",
    "weekly": false,
-   "title": "일용근로소득 지급명세서 제출",
+   "title": "일용근로소득 지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-02-29-r2-391",
+   "id": "d-2028-02-29-04",
    "date": "2028-02-29",
    "weekly": false,
-   "title": "방과후학교 강사 (전)월보수액 신고",
+   "title": "근로·사업·기타소득 간이지급명세서 제출 확인",
    "detail": "",
    "category": "급여",
    "source": "default"
   },
   {
-   "id": "d-2028-02-29-r2-392",
+   "id": "d-2028-02-29-02",
+   "date": "2028-02-29",
+   "weekly": false,
+   "title": "최종추경 후 목적사업비 간주추경 점검",
+   "detail": "",
+   "category": "예산",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-29-06",
+   "date": "2028-02-29",
+   "weekly": false,
+   "title": "방과후강사 (전)월보수액 신고 확인",
+   "detail": "",
+   "category": "급여",
+   "source": "default"
+  },
+  {
+   "id": "d-2028-02-29-07",
    "date": "2028-02-29",
    "weekly": false,
    "title": "학교보안관 운영지원금 명시이월확정",
    "detail": "",
-   "category": "관리자",
+   "category": "기타",
    "source": "default"
   }
  ],
@@ -6119,13 +6425,13 @@
  "changelog": [
   {
    "version": "2027-2028.2",
-   "date": "2026-11-21",
-   "summary": "새 업무달력 엑셀로 원본 일정을 바꿨습니다. 업무 601건 → 657건(새로 생기거나 문구가 바뀐 업무 392건, 빠지거나 문구가 바뀐 업무 336건). 공휴일 이름 정리(대체공휴일), 식목일 제외."
+   "date": "2026-11-23",
+   "summary": "6건 수정\n· 수정: 1.3.(주간) □ 공무직 현원 변동 보고\n· 수정: 1.3.(주간) □ 2026년 상시근로자 장애인고용현황 보고자료(공문 시행 시)\n· 수정: 1.9. □ 연간 기본운영비 전입금 통보\n· 수정: 1.11. □ 12월 4대 보험 납부세 신고 및 납부(10일,자동이체)\n· 수정: 1.14. □ 4대 보험 취득·상실·변동 신고\n· 수정: 1.20. □ 4대 보험 납부 고지 확인"
   },
   {
-   "version": "2027-2028.3",
-   "date": "2026-11-21",
-   "summary": "현업업무종사자 정기교육 문구를 \"반기별\"로 통일(2027.2.25., 2027.8.30., 2028.2.28.)"
+   "version": "2027-2028.4",
+   "date": "2026-11-28",
+   "summary": "일정을 새 분류로 바꿨습니다. 업무 659건 → 691건.\n분야: 예산 21, 급여 273, 시설 84, 세입 56, 세출 116, 학운위 30, 물품 26, 기타 85"
   }
  ]
 }
