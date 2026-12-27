@@ -29,16 +29,15 @@ header::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
 .yr b:nth-child(1){color:var(--navy)}.yr b:nth-child(2){color:var(--red2)}.yr b:nth-child(3){color:var(--yellow)}.yr b:nth-child(4){color:var(--blue2)}
 .bt{display:flex;flex-direction:column;line-height:1.15}.bt strong{font-size:18px;font-weight:900;letter-spacing:-.4px}.bt span{font-size:12px;color:var(--sub)}
 .brand svg{flex:none}
-/* 흰 배경 로고가 머리글 바탕색과 어울리도록 multiply 로 겹침 */
-.brand .logo{display:block;flex:none;height:48px;width:auto;mix-blend-mode:multiply}
+.brand .logo{display:block;flex:none;height:42px;width:auto}
 @media (max-width:1500px){header .search input{width:150px}}
 @media (max-width:1320px){header{gap:10px}header .search input{width:120px}header .hbtn{padding:5px 9px}}
 @media (max-width:760px){
   header{gap:8px;padding:10px 12px}
-  .brand{display:contents}
-  .bt{order:2}.bt strong{font-size:15px}.bt span{font-size:11px}
-  .brand .logo{order:0;height:36px}
-  .brand .yr{order:1;font-size:20px}
+  .brand{display:grid;grid-template-columns:auto 1fr;gap:6px 8px;width:100%}
+  .bt strong{font-size:15px}.bt span{font-size:11px}
+  .brand .logo{grid-column:1/-1;height:34px}
+  .brand .yr{font-size:20px}
   header .nav{order:4;margin-left:0}
   header .hbtn{order:5}
   header .search{order:6;margin-left:0;width:100%}header .search input{width:100%}
@@ -182,7 +181,7 @@ aside .cnt{font-size:12px;color:var(--sub);font-weight:500}
 .install h4{margin:0 0 6px;font-size:15px;color:var(--navy)}
 .install ol{margin:6px 0 10px;padding-left:18px;line-height:1.6}
 @media (max-width:1100px){aside{display:none}}
-.dots{display:none}
+.mmore{display:none}
 /* ---------- 휴대폰 화면 ---------- */
 @media (max-width:760px){
   html,body{height:auto}
@@ -192,21 +191,24 @@ aside .cnt{font-size:12px;color:var(--sub);font-weight:500}
   .chips{margin-left:0;gap:5px}.chip{font-size:12.5px;padding:3px 9px 3px 7px}
   .nbar{padding:0 12px 6px}
   main{display:block}
-  .cal{--cols:30px repeat(7,minmax(0,1fr));padding:6px 8px 10px}
+  .cal{--cols:repeat(8,minmax(0,1fr));padding:6px 4px 10px}
   .dow{font-size:12px}.dow div{padding:0 3px;text-align:center}
   .dow .wkh{font-size:0}.dow .wkh::after{content:"주";font-size:12px}
   .grid{flex:none;grid-template-rows:none!important;grid-auto-rows:minmax(58px,auto);border-radius:6px}
-  .cell{padding:4px 3px;cursor:pointer;align-items:center}
-  .cell .items,.cell .add,.cell .wkd{display:none}
+  .cell{padding:4px 2px;cursor:pointer}
+  .cell .add,.cell .wkd{display:none}
   .chead{flex-direction:column;gap:0;margin:0;align-items:center}
   .dnum{font-size:13px}
   .hname{font-size:9px;max-width:100%;text-align:center}
   .cell.wkc{padding:4px 1px;border-right-width:1.5px}
   .wkl{font-size:11px}
-  .dots{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin-top:4px;max-width:100%}
-  .dots i{width:6px;height:6px;border-radius:50%;display:block}
-  .dots i.dn{opacity:.3}
-  .dots b{flex-basis:100%;text-align:center;font-size:10px;color:var(--sub);font-weight:700;line-height:1.3}
+  /* 칸에는 업무 3건까지 글자로 보이고, 칸을 누르면 그날 전체가 열림 */
+  .items{pointer-events:none}
+  .it{display:block;font-size:10.5px;line-height:1.25;letter-spacing:-.4px;padding:1px 1px 1px 3px;border-left-width:2px;border-radius:2px}
+  .it .tag{display:none}
+  .it .tx{-webkit-line-clamp:3;word-break:break-all}
+  .it:nth-child(n+4){display:none}
+  .mmore{display:block;text-align:center;font-size:10.5px;color:var(--navy2);font-weight:700;margin-top:2px}
   .cell:active{background:#efe9df}
   aside{display:block!important;width:auto;border-left:0;border-top:1px solid var(--line);margin:4px 8px 16px;border-radius:10px;border:1px solid var(--line)}
   .list{flex:none}
@@ -219,7 +221,7 @@ aside .cnt{font-size:12px;color:var(--sub);font-weight:500}
 <body>
 <header>
   <div class="brand">
-    <img class="logo" src="icons/union-logo.png" width="535" height="114" alt="서울특별시교육청노동조합">
+    <img class="logo" src="icons/union-logo.png" width="481" height="105" alt="서울특별시교육청노동조합">
     <span class="yr" aria-hidden="true"><b>2</b><b>0</b><b>2</b><b>7</b></span>
     <span class="bt"><strong>한눈에 쏙 서울교육행정달력</strong></span>
   </div>
@@ -344,6 +346,7 @@ const MONTHS = SEED.months.map(m => ({...m, key: m.year+'-'+String(m.month).padS
 // ---------- storage ----------
 let store = {edits:{}, added:[], done:{}, deleted:{}, months:{}, filter:{}, mine:false, installSeen:false};
 try { const s = JSON.parse(localStorage.getItem(KEY)||'null'); if (s) store = Object.assign(store, s); } catch(e){}
+if (window.matchMedia('(max-width:760px)').matches) store.view = 'cal';   // 휴대폰은 항상 달력으로 시작
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(store)); } catch(e){} }
 
 // 없어진 분야(지출·관리자)로 저장된 개인 업무·수정 내용은 새 분야에 맞춤
@@ -448,11 +451,8 @@ let printing = false;
 const MOBILE = () => window.matchMedia('(max-width:760px)').matches;
 function addItems(cell, box, list, ds){
   list.forEach(t => box.appendChild(itemEl(t)));
-  if (list.length){ // 휴대폰용 요약 점(분야 색)과 건수
-    const dots = document.createElement('div'); dots.className = 'dots';
-    list.slice(0, 6).forEach(t => { const d = document.createElement('i'); d.style.background = `var(--c${t.category})`; if (store.done[t.id]) d.className = 'dn'; dots.appendChild(d); });
-    const c = document.createElement('b'); c.textContent = list.length; dots.appendChild(c);
-    cell.appendChild(dots);
+  if (list.length > 3){ // 휴대폰에서 칸에 다 못 보여 준 건수
+    const mm = document.createElement('div'); mm.className = 'mmore'; mm.textContent = `+${list.length - 3}건`; cell.appendChild(mm);
   }
   cell.ondragover = e => { e.preventDefault(); cell.classList.add('drop'); };
   cell.ondragleave = () => cell.classList.remove('drop');
