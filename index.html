@@ -7,8 +7,7 @@
 <meta name="theme-color" content="#0E3D5C">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<img src="./union-logo.png" alt="서울특별시교육청노동조합" style="height:36px; vertical-align:middle; margin-right:8px;">
-  <title>한눈에 쏙 서울교육행정달력</title>
+<title>한눈에 쏙 서울교육행정달력</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Poppins:wght@800&display=swap">
 <style>
 :root{
@@ -30,12 +29,15 @@ header::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
 .yr b:nth-child(1){color:var(--navy)}.yr b:nth-child(2){color:var(--red2)}.yr b:nth-child(3){color:var(--yellow)}.yr b:nth-child(4){color:var(--blue2)}
 .bt{display:flex;flex-direction:column;line-height:1.15}.bt strong{font-size:18px;font-weight:900;letter-spacing:-.4px}.bt span{font-size:12px;color:var(--sub)}
 .brand svg{flex:none}
+/* 흰 배경 로고가 머리글 바탕색과 어울리도록 multiply 로 겹침 */
+.brand .logo{display:block;flex:none;height:48px;width:auto;mix-blend-mode:multiply}
 @media (max-width:1500px){header .search input{width:150px}}
 @media (max-width:1320px){header{gap:10px}header .search input{width:120px}header .hbtn{padding:5px 9px}}
 @media (max-width:760px){
   header{gap:8px;padding:10px 12px}
   .brand{display:contents}
   .bt{order:2}.bt strong{font-size:15px}.bt span{font-size:11px}
+  .brand .logo{order:0;height:36px}
   .brand .yr{order:1;font-size:20px}
   header .nav{order:4;margin-left:0}
   header .hbtn{order:5}
@@ -151,6 +153,7 @@ aside .cnt{font-size:12px;color:var(--sub);font-weight:500}
   body{display:block;background:#fff;font-size:9pt}
   .nav button,.search,.hbtn,.chips,aside,.install,.toast,.nbar,.add,.scrim{display:none!important}
   header{padding:4px 0}.subbar{padding:2px 0;background:#fff}
+  .brand .logo{height:34px}
   .nav select{border:0;appearance:none;-webkit-appearance:none;font-size:13pt;background:none}
   main{display:block}.cal{display:block;padding:0}
   .grid{grid-template-rows:none!important;grid-auto-rows:auto!important;overflow:visible;border-radius:0;background:#fff;gap:0;border:0}
@@ -216,6 +219,7 @@ aside .cnt{font-size:12px;color:var(--sub);font-weight:500}
 <body>
 <header>
   <div class="brand">
+    <img class="logo" src="icons/union-logo.png" width="535" height="114" alt="서울특별시교육청노동조합">
     <span class="yr" aria-hidden="true"><b>2</b><b>0</b><b>2</b><b>7</b></span>
     <span class="bt"><strong>한눈에 쏙 서울교육행정달력</strong></span>
   </div>
