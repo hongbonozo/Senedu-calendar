@@ -29,14 +29,17 @@ header::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
 .yr b:nth-child(1){color:var(--navy)}.yr b:nth-child(2){color:var(--red2)}.yr b:nth-child(3){color:var(--yellow)}.yr b:nth-child(4){color:var(--blue2)}
 .bt{display:flex;flex-direction:column;line-height:1.15}.bt strong{font-size:18px;font-weight:900;letter-spacing:-.4px}.bt span{font-size:12px;color:var(--sub)}
 .brand svg{flex:none}
-.brand .logo{display:block;flex:none;height:42px;width:auto}
+.logo-link{display:block;flex:none;border-radius:6px}
+.logo-link:focus-visible{outline:2px solid var(--navy2);outline-offset:3px}
+.brand .logo{display:block;height:42px;width:auto}
 @media (max-width:1500px){header .search input{width:150px}}
 @media (max-width:1320px){header{gap:10px}header .search input{width:120px}header .hbtn{padding:5px 9px}}
 @media (max-width:760px){
   header{gap:8px;padding:10px 12px}
   .brand{display:grid;grid-template-columns:auto 1fr;gap:6px 8px;width:100%}
   .bt strong{font-size:15px}.bt span{font-size:11px}
-  .brand .logo{grid-column:1/-1;height:34px}
+  .logo-link{grid-column:1/-1;justify-self:start}
+  .brand .logo{height:34px}
   .brand .yr{font-size:20px}
   header .nav{order:4;margin-left:0}
   header .hbtn{order:5}
@@ -221,7 +224,7 @@ aside .cnt{font-size:12px;color:var(--sub);font-weight:500}
 <body>
 <header>
   <div class="brand">
-    <img class="logo" src="icons/union-logo.png" width="481" height="105" alt="서울특별시교육청노동조합">
+    <a class="logo-link" href="https://seu.or.kr/" target="_blank" rel="noopener" title="서울특별시교육청노동조합 누리집 열기"><img class="logo" src="icons/union-logo-clear.png" width="481" height="105" alt="서울특별시교육청노동조합"></a>
     <span class="yr" aria-hidden="true"><b>2</b><b>0</b><b>2</b><b>7</b></span>
     <span class="bt"><strong>한눈에 쏙 서울교육행정달력</strong></span>
   </div>
