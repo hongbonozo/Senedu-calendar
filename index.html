@@ -33,7 +33,7 @@ header::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
 .logo-link:focus-visible{outline:2px solid var(--navy2);outline-offset:3px}
 .brand .logo{display:block;height:42px;width:auto}
 @media (max-width:1500px){header .search input{width:150px}}
-@media (max-width:1320px){header{gap:10px}header .search input{width:120px}header .hbtn{padding:5px 9px}}
+@media (max-width:1430px){header{gap:10px}header .search input{width:90px}header .hbtn{padding:5px 9px}}
 @media (max-width:760px){
   header{gap:8px;padding:10px 12px}
   .brand{display:grid;grid-template-columns:auto 1fr;gap:6px 8px;width:100%}
@@ -240,6 +240,7 @@ aside .cnt{font-size:12px;color:var(--sub);font-weight:500}
   </div>
   <button class="hbtn" id="viewBtn" title="달력/목록 바꾸기">목록</button>
   <button class="hbtn" id="printBtn">인쇄</button>
+  <button class="hbtn" id="myBtn" title="내 개인 일정을 엑셀 파일로 한꺼번에 추가">엑셀로 추가</button>
   <button class="hbtn" id="uploadBtn" hidden>일정 업로드</button>
   <button class="hbtn" id="backupBtn">백업·내보내기</button>
 </header>
@@ -323,6 +324,18 @@ aside .cnt{font-size:12px;color:var(--sub);font-weight:500}
   <div class="ft" style="flex-wrap:wrap"><button class="btn danger" id="upRevert" hidden></button><span style="flex:1"></span><button class="btn" data-close>닫기</button><button class="btn" id="upDeploy" hidden>배포용 파일 저장</button><button class="btn pri" id="upApply" hidden>이 컴퓨터에만 적용</button></div>
 </div></div>
 
+<div class="scrim" id="myScrim"><div class="dlg" role="dialog" aria-modal="true">
+  <h2>내 일정 엑셀로 추가<button class="x" data-close>×</button></h2>
+  <div class="bd">
+    <div class="orig">기존 일정은 그대로 두고, 엑셀에 적은 내 일정만 더합니다. 추가한 일정은 <b>이 기기의 내 화면에만</b> 보입니다.<br>1. 양식을 받아 날짜와 업무 항목을 적고 저장합니다.<br>2. 저장한 파일을 아래에서 고릅니다.<br>3. 내용을 확인하고 <b>추가</b>를 누릅니다.</div>
+    <div><a class="btn" id="myForm" href="data/my-schedule-form.xlsx" download="내일정_엑셀양식.xlsx" style="display:inline-block;text-decoration:none">엑셀 양식 받기</a></div>
+    <label>작성한 엑셀 파일<input type="file" id="myFile" accept=".xlsx"></label>
+    <div class="upd" id="myPrev" hidden></div>
+    <div class="orig" id="myMsg" style="white-space:pre-wrap;color:var(--red)" role="alert" hidden></div>
+  </div>
+  <div class="ft"><button class="btn danger" id="myClear" hidden></button><span style="flex:1"></span><button class="btn" data-close>닫기</button><button class="btn pri" id="myApply" hidden></button></div>
+</div></div>
+
 <div class="toast" id="toast"><span id="toastMsg"></span><button id="toastUndo">실행 취소</button></div>
 
 <div class="install" id="install">
@@ -361,8 +374,12 @@ for (const [id, e] of Object.entries(store.edits)){
 }
 store.added.forEach(t => used.add(t.category));
 Object.values(store.edits).forEach(e => e.category && used.add(e.category));
-const CATS = sortCats([...used].filter(Boolean));
-CATS.filter(c => !ORDER.includes(c)).forEach(c => { ABBR[c] = c[0]; document.documentElement.style.setProperty('--c'+c, '#5E6B78'); });
+const CATS = [];
+function addCats(list){
+  CATS.splice(0, CATS.length, ...sortCats([...new Set([...CATS, ...list])].filter(Boolean)));
+  CATS.filter(c => !ORDER.includes(c)).forEach(c => { ABBR[c] = c[0]; document.documentElement.style.setProperty('--c'+c, '#5E6B78'); });
+}
+addCats([...used]);
 
 const base = {}; SEED.tasks.forEach(t => base[t.id] = t);
 const hol = {}; SEED.holidays.forEach(h => (hol[h.date] = hol[h.date] ? hol[h.date]+' · '+h.name : h.name));
@@ -453,6 +470,7 @@ function itemEl(t){
 let printing = false;
 const MOBILE = () => window.matchMedia('(max-width:760px)').matches;
 function addItems(cell, box, list, ds){
+  list = [...list].sort((a,b) => (b.source === 'user') - (a.source === 'user'));   // 내가 추가한 업무가 '더 보기'에 가려지지 않게 맨 위로
   list.forEach(t => box.appendChild(itemEl(t)));
   if (list.length > 3){ // 휴대폰에서 칸에 다 못 보여 준 건수
     const mm = document.createElement('div'); mm.className = 'mmore'; mm.textContent = `+${list.length - 3}건`; cell.appendChild(mm);
@@ -961,6 +979,99 @@ f('upRevert').onclick = () => {
 };
 // 담당자용: 주소 끝에 ?admin 을 붙여 열 때만 버튼 표시
 f('uploadBtn').hidden = !new URLSearchParams(location.search).has('admin');
+
+// ---------- 내 일정 엑셀로 추가 (기존 일정은 그대로 두고 store.added에 더함) ----------
+const taskKey = t => [t.date, !!t.weekly, t.title.replace(/\s+/g,' ')].join('|');
+function readMine({sheets, d1904}){
+  const need = ['날짜','업무항목'];
+  const t = table(sheets['내 일정'], need) || table(sheets['업무항목별'], need) || Object.values(sheets).map(r => table(r, need)).find(Boolean);
+  if (!t) throw new UploadError('첫 줄에 "날짜"와 "업무 항목" 칸이 있는 시트를 찾지 못했습니다. [엑셀 양식 받기]로 받은 파일에 적어 주세요.');
+  const cell = (r, name) => str(r[t.col[name]]);
+  const lo = weekRange(FIRST)[0], hi = weekRange(LAST)[1];
+  // 이미 있는 업무: 화면의 업무와, 내가 고친 업무의 원본
+  const have = new Set(allTasks().flatMap(x => base[x.id] ? [taskKey(x), taskKey(base[x.id])] : [taskKey(x)]));
+  const tasks = [], out = [], errors = []; let dup = 0;
+  for (const r of t.body){
+    const raw = cell(r,'업무항목'), when = cell(r,'날짜'), note = cell(r,'비고');
+    if (!raw && !when) continue;
+    if (!when && note.includes('첫 주')) { dup++; continue; }   // 전체 일정 엑셀에만 있는, 날짜 없는 첫 주 칸
+    let date = toDate(r[t.col['날짜']], d1904);
+    if (!date){ errors.push(`${r.no}행: 날짜를 2027-03-02처럼 적어 주세요.`); continue; }
+    if (!raw){ errors.push(`${r.no}행: 업무 항목이 비어 있습니다.`); continue; }
+    let category = cell(r,'분야').replace(/\s/g,'') || '개인';
+    if (!/^[가-힣A-Za-z0-9]{1,10}$/.test(category)){ errors.push(`${r.no}행: 분야는 기호 없이 10자 이내로 적어 주세요.`); continue; }
+    if (!CATS.includes(category) && CATS.includes(LEGACY[category])) category = LEGACY[category];
+    const weekly = /주간 확인|일요일 칸/.test(note);
+    if (weekly) date = weekRange(date)[0];
+    const lines = raw.split('\n').map(str).filter(Boolean);
+    const detail = [...lines.slice(1), ...cell(r,'세부내용').split('\n').map(str).filter(Boolean)].map(x => x.replace(/^[※\-]\s*/,'')).join(' / ');
+    const task = {date, weekly, title: lines[0], detail, category, memo: cell(r,'메모')};
+    if (date < lo || date > hi){ out.push(task); continue; }
+    const k = taskKey(task);
+    if (have.has(k)){ dup++; continue; }
+    have.add(k); tasks.push(task);
+  }
+  if (errors.length) throw new UploadError('아래 줄을 고쳐 저장한 뒤 파일을 다시 골라 주세요.\n' + errors.slice(0,8).join('\n') + (errors.length > 8 ? `\n외 ${errors.length-8}건` : ''));
+  if (!tasks.length && !out.length && !dup) throw new UploadError('파일에 적힌 일정이 없습니다.');
+  tasks.sort((a,b) => a.date.localeCompare(b.date));
+  return {tasks, out, dup};
+}
+let mine = null, myNo = 0, clearArm = false;
+const fromXlsx = () => store.added.filter(t => t.via === 'xlsx' && !store.deleted[t.id]);
+const clearLabel = () => `엑셀로 추가한 일정 모두 지우기 (${fromXlsx().length}건)`;
+function myErr(t){ f('myMsg').hidden = !t; f('myMsg').textContent = t; }
+function myReset(){ mine = null; f('myPrev').hidden = f('myApply').hidden = true; myErr(''); }
+// 저장 공간이 모자라면 되돌리고 false
+function changeAdded(change){
+  const before = JSON.stringify(store);
+  change();
+  try { localStorage.setItem(KEY, JSON.stringify(store)); return true; }
+  catch(e){ store = JSON.parse(before); return false; }
+}
+f('myBtn').onclick = () => {
+  closeAll(); myReset(); myNo++; f('myFile').value = '';
+  f('myClear').hidden = !fromXlsx().length; f('myClear').textContent = clearLabel(); clearArm = false;
+  f('myScrim').classList.add('on');
+};
+f('myFile').onchange = async () => {
+  const file = f('myFile').files[0], no = ++myNo;
+  myReset();
+  if (!file) return;
+  try {
+    if (/\.xls$/i.test(file.name)) throw new UploadError('예전 엑셀 형식(.xls)입니다. 엑셀에서 .xlsx 형식으로 다시 저장해 주세요.');
+    if (file.size > 10e6) throw new UploadError('파일이 너무 큽니다(10MB 이하).');
+    if (typeof DecompressionStream === 'undefined') throw new UploadError('이 브라우저에서는 읽을 수 없습니다. 최신 Edge나 Chrome을 사용해 주세요.');
+    const r = readMine(await readXlsx(await file.arrayBuffer()));
+    if (no !== myNo) return;
+    const line = t => `  - ${t.date} [${t.category}] ${t.title}`;
+    f('myPrev').textContent = [
+      r.tasks.length ? `새로 추가할 일정 ${r.tasks.length}건` : '새로 추가할 일정이 없습니다.', ...r.tasks.map(line),
+      ...(r.dup ? ['', `이미 달력에 있어 건너뛰는 일정 ${r.dup}건`] : []),
+      ...(r.out.length ? ['', `달력 기간(${FIRST}~${LAST}) 밖이라 빠지는 일정 ${r.out.length}건`, ...r.out.map(line)] : [])
+    ].join('\n');
+    f('myPrev').hidden = false;
+    if (r.tasks.length){ mine = r.tasks; f('myApply').textContent = `${mine.length}건 추가`; f('myApply').hidden = false; }
+  } catch(e){
+    if (no !== myNo) return;
+    myErr(e instanceof UploadError ? e.message : '파일을 읽지 못했습니다. 암호가 걸려 있으면 풀고, 엑셀에서 .xlsx 형식으로 다시 저장해 주세요.');
+  }
+};
+f('myApply').onclick = () => {
+  if (!mine) return;
+  const stamp = 'u-' + Date.now().toString(36), add = mine.map((t,i) => ({id: `${stamp}-${i+1}`, source:'user', via:'xlsx', ...t}));
+  const ok = changeAdded(() => { store.added.push(...add); add.forEach(t => delete store.filter[t.category]); });
+  if (!ok){ myErr('저장 공간이 부족해 추가하지 못했습니다.'); return; }
+  addCats(add.map(t => t.category));
+  const ids = new Set(add.map(t => t.id));
+  closeAll(); jumpTo(add[0].date); render();
+  toast(`내 일정 ${add.length}건을 추가했습니다.`, () => { store.added = store.added.filter(t => !ids.has(t.id)); save(); render(); });
+};
+f('myClear').onclick = () => {
+  if (!clearArm){ clearArm = true; f('myClear').textContent = '정말 지울까요? 한 번 더 누르세요'; setTimeout(() => { clearArm = false; f('myClear').textContent = clearLabel(); }, 4000); return; }
+  const gone = fromXlsx(), ids = new Set(gone.map(t => t.id));
+  store.added = store.added.filter(t => !ids.has(t.id)); save(); closeAll(); render();
+  toast(`엑셀로 추가한 일정 ${gone.length}건을 지웠습니다.`, () => { store.added.push(...gone); save(); render(); });
+};
 // ---------- misc ----------
 let toastT, undoFn;
 function toast(text, undo){
